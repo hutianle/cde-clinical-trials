@@ -14277,5 +14277,41 @@
     "query_term": "Hangzhou Sino-American Huadong  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海医药工业研究院/ 江苏康缘药业股份有限公司": {
+    "sponsor_en": "Shanghai Institute of Pharmaceutical Industry / Jiangsu Kanion Pharmaceutical Co Ltd",
+    "query_term": "Shanghai Institute of  Industry",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "锐正基因（苏州）有限公司": {
+    "sponsor_en": "Ruizheng Gene (Suzhou) Co., Ltd.",
+    "query_term": "Ruizheng Gene (Suzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "朗煜医药科技（杭州）有限公司": {
+    "sponsor_en": "Langyu Pharmaceutical Technology (Hangzhou) Co., Ltd.",
+    "query_term": "Langyu   (Hangzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "F. Hoffmann-La Roche Ltd/ 罗氏（中国）投资有限公司/ 1) F. Hoffmann-La Roche Ltd; 2) Roche Diagnostics GmbH": {
+    "sponsor_en": "F. Hoffmann-La Roche Ltd / Roche (China) Investment Co., Ltd. / 1) F. Hoffmann-La Roche Ltd; 2) Roche Diagnostics GmbH",
+    "query_term": "F. Hoffmann-La Roche Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "杭州卫本药业有限公司": {
+    "sponsor_en": "Hangzhou Weiben Pharmaceutical Co., Ltd.",
+    "query_term": "Hangzhou Weiben  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "杭州爱科瑞思生物医药有限公司": {
+    "sponsor_en": "Hangzhou Aikeersi Biopharmaceuticals Co., Ltd.",
+    "query_term": "Hangzhou Aikeersi Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
