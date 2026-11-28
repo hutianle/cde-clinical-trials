@@ -14070,5 +14070,39 @@
     "query_term": "JiangSuShengZhong  Research Institute",
     "has_us_site": false,
     "us_trials": []
+  },
+  "JiaRay Pharmaceuticals, Inc./ 江苏佳瑞生物技术有限公司/ Pharmaceutics International Inc.": {
+    "sponsor_en": "JiaRay Pharmaceuticals, Inc. / Jiangsu Jiarui Biotechnology Co., Ltd. / Pharmaceutics International Inc.",
+    "query_term": "JiaRay , Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "常州恒邦药业有限公司/ 上海翰森生物医药科技有限公司": {
+    "sponsor_en": "Changzhou Hengbang Pharmaceutical Co., Ltd. / Shanghai Hansoh Biopharmaceuticals Co., Ltd.",
+    "query_term": "Hansoh",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06846710",
+      "NCT06892379",
+      "NCT02981108"
+    ]
+  },
+  "中南民族大学": {
+    "sponsor_en": "South-Central MINZU University",
+    "query_term": "South-Central MINZU University",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Kadmon Pharmaceuticals, LLC/ 烨辉医药科技（上海）有限公司/ UPM Pharmaceuticals, Inc.": {
+    "sponsor_en": "Kadmon Pharmaceuticals, LLC / Yieh Phui Medical Technology (Shanghai) Co., Ltd. / UPM Pharmaceuticals, Inc.",
+    "query_term": "Kadmon , LLC",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京三众医药科技有限公司": {
+    "sponsor_en": "Nanjing Sanzhong Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Nanjing Sanzhong   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
