@@ -4,7 +4,7 @@
 > - **US Site Signal (`us_site`):** Confirmed clinical trial with sites in the United States registered on ClinicalTrials.gov (API v2).
 > - **Dual Filing Signal (`dual_filing`):** CDE Class 1 innovative candidate in Phase II/III with international trial registration identifier.
 > - **Manual BD Columns:** FDA IND/Orphan Drug designations and recent licensing/financing news are reserved as manual diligence fields.
-> - **Generated Date:** 2026-11-28 | **Identified High-Priority Sponsors:** 234
+> - **Generated Date:** 2026-11-28 | **Identified High-Priority Sponsors:** 235
 
 | # | Sponsor (English) | Sponsor (Chinese) | Overseas Signal(s) | China CDE Trial(s) | US Trial NCT(s) | FDA IND / Orphan Status | Licensing / Financing News | Priority |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -242,6 +242,7 @@
 | 232 | Karuna Therapeutics, Inc. / BPSI Pharmaceutical R&D (Beijing) Co., Ltd. / Catalent Pharma Solutions, LLC | Karuna Therapeutics, Inc./ 百时益医药研发（北京）有限公司/ Catalent Pharma Solutions, LLC | US Trial Site | CTR20243465 | NCT04659161, NCT05145413 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 233 | Novartis Pharma AG / Novartis (China) BioMedical Research Co., Ltd. / Advanced Accelerator Applications (Italy) S.R.L.; Advanced Accelerator Applications Ibérica, S.L.U. | Novartis Pharma AG/ 诺华（中国）生物医学研究有限公司/ Advanced Accelerator Applications (Italy) S.R.L.；Advanced Accelerator Applications Ibérica, S.L.U. | US Trial Site | CTR20243344 | NCT07801495, NCT02513667 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 234 | Chengdu Kanghong Pharmaceutical group co Ltd / Chengdu Push Pharmaceutical Co., Ltd. | 成都康弘药业集团股份有限公司/ 成都普什制药有限公司 | US Trial Site | CTR20243165 | NCT03577899, NCT03630952 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
+| 235 | Novo Nordisk A/S, Denmark / Novo Nordisk (China) Pharmaceuticals Co., Ltd. / Vetter-Pharma Fertigung GmbH & Co. KG | 丹麦诺和诺德公司/ 诺和诺德（中国）制药有限公司/ Vetter-Pharma Fertigung GmbH & Co. KG | US Trial Site | CTR20243145 | NCT07207811, NCT07855133 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 
 ### Strategic BD Guidance:
 1. **Cross-Border Licensing:** Sponsors with active US clinical trials have existing regulatory momentum and overseas clinical operations.

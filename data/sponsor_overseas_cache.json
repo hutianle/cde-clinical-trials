@@ -14370,5 +14370,59 @@
       "NCT03577899",
       "NCT03630952"
     ]
+  },
+  "丹麦诺和诺德公司/ 诺和诺德（中国）制药有限公司/ Vetter-Pharma Fertigung GmbH & Co. KG": {
+    "sponsor_en": "Novo Nordisk A/S, Denmark / Novo Nordisk (China) Pharmaceuticals Co., Ltd. / Vetter-Pharma Fertigung GmbH & Co. KG",
+    "query_term": "Novo Nordisk A",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT07207811",
+      "NCT07855133",
+      "NCT01919489",
+      "NCT01076647",
+      "NCT04760626"
+    ]
+  },
+  "中国科学院上海药物研究所/ 上海润石医药科技有限公司": {
+    "sponsor_en": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences / Shanghai Runshi Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏万高药业股份有限公司": {
+    "sponsor_en": "Jiangsu Wango Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Wango  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州六顺生物科技股份有限公司": {
+    "sponsor_en": "Guangzhou Liushun Biotechnology Co., Ltd.",
+    "query_term": "Guangzhou Liushun  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "GlaxoSmithKline Biologicals SA/ 葛兰素史克（中国）投资有限公司/ GlaxoSmithKline Biologicals SA；GlaxoSmithKline Biologicals SAS": {
+    "sponsor_en": "GlaxoSmithKline Biologicals SA / GlaxoSmithKline (China) Investment Co., Ltd. / GlaxoSmithKline Biologicals SA; GlaxoSmithKline Biologicals SAS",
+    "query_term": "GlaxoSmithKline Biologicals SA",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "艾码生物科技（南京）有限公司": {
+    "sponsor_en": "Aima Biotechnology (Nanjing) Co., Ltd.",
+    "query_term": "Aima  (Nanjing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "康方汇科（上海）生物有限公司/ 中山康方生物医药有限公司/ 康方药业有限公司": {
+    "sponsor_en": "KangFangHuiKe ( Shanghai ) Bio Co., Ltd. / Zhongshan Kangfang Biomedical Co., Ltd. / CSPC Pharmaceutical Group Limited",
+    "query_term": "KangFangHuiKe ( Shanghai ) Bio .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "---/ 拜耳医药保健有限公司": {
+    "sponsor_en": "--- / Bayer Healthcare, LLC",
+    "query_term": "---",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
