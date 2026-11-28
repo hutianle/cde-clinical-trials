@@ -14424,5 +14424,23 @@
     "query_term": "---",
     "has_us_site": false,
     "us_trials": []
+  },
+  "苏州浦合医药科技有限公司": {
+    "sponsor_en": "Suzhou Puhe Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Suzhou Puhe   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "英诺湖医药（杭州）有限公司": {
+    "sponsor_en": "InnoLake Pharmaceuticals (Hangzhou) Co., Ltd.",
+    "query_term": "InnoLake  (Hangzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "宜明凯尔生物医药技术（上海）有限公司/ 宜明昂科生物医药技术（上海）股份有限公司": {
+    "sponsor_en": "Yimingkail Biotechnology (Shanghai) Co., Ltd. / ImmuQuad Biopharmaceuticals (Shanghai) Co., Ltd.",
+    "query_term": "Yimingkail  (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
