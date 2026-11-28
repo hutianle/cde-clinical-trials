@@ -14058,5 +14058,17 @@
     "query_term": "Chengdu Tianshizhen  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "常州制药厂有限公司/ 上海上药中西制药有限公司": {
+    "sponsor_en": "Changzhou Pharmaceutical Factory Co., Ltd. / Shanghai Shyndec Pharmaceutical Co., Ltd.",
+    "query_term": "Changzhou  Factory .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏省中医药研究院/ 南京中山制药有限公司": {
+    "sponsor_en": "JiangSuShengZhong Pharmaceuticals Research Institute / Nanjing Zhongshan Pharmaceutical Co., Ltd.",
+    "query_term": "JiangSuShengZhong  Research Institute",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
