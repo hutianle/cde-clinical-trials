@@ -14343,5 +14343,32 @@
     "query_term": "Chengdu Aorui  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "苏州开禧医药有限公司": {
+    "sponsor_en": "Suzhou Kaixi Pharmaceutical Co., Ltd.",
+    "query_term": "Suzhou Kaixi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "辰欣药业股份有限公司/ 天津辰欣药物研究有限公司": {
+    "sponsor_en": "Chenxin Pharmaceutical Co., Ltd. / Tianjin Chenxin Pharmaceutical Research Co., Ltd.",
+    "query_term": "Chenxin  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "天津键凯科技有限公司": {
+    "sponsor_en": "Tianjin Jiankai Technology Co., Ltd.",
+    "query_term": "Tianjin Jiankai  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都康弘药业集团股份有限公司/ 成都普什制药有限公司": {
+    "sponsor_en": "Chengdu Kanghong Pharmaceutical group co Ltd / Chengdu Push Pharmaceutical Co., Ltd.",
+    "query_term": "Kanghong",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03577899",
+      "NCT03630952"
+    ]
   }
 }
