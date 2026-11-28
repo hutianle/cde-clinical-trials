@@ -14028,5 +14028,35 @@
     "query_term": "Hainan Guangshengyu  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Fresenius Kabi AB/ Fresenius Kabi Norge AS/ 费森尤斯卡比华瑞制药有限公司": {
+    "sponsor_en": "Fresenius Kabi AB / Fresenius Kabi Norge AS / Fresenius Kabi Huari Pharmaceutical Co., Ltd.",
+    "query_term": "Fresenius Kabi AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州盛迪亚生物医药有限公司/ 上海盛迪医药有限公司": {
+    "sponsor_en": "Suzhou Shengdiya Biopharmaceuticals Co., Ltd. / Shanghai Shengdi Pharmaceutical Co., Ltd.",
+    "query_term": "Suzhou Shengdiya Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Pfizer Inc./ 辉瑞投资有限公司/ Pfizer Inc.; Pfizer Limited/ NA": {
+    "sponsor_en": "Pfizer Inc. / Pfizer Inc. / Pfizer Inc.; Pfizer Limited / NA",
+    "query_term": "Pfizer Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "F. Hoffmann-La Roche Ltd./ 罗氏（中国）投资有限公司/ Genentech, Inc.": {
+    "sponsor_en": "F. Hoffmann-La Roche Ltd. / Roche (China) Investment Co., Ltd. / Genentech, Inc.",
+    "query_term": "F. Hoffmann-La Roche Ltd.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都天视珍生物技术有限公司": {
+    "sponsor_en": "Chengdu Tianshizhen Biotechnology Co., Ltd.",
+    "query_term": "Chengdu Tianshizhen  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
