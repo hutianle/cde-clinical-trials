@@ -14163,5 +14163,53 @@
     "query_term": "Yinuo (Zhejiang)  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "杭州瑞臻医药有限公司": {
+    "sponsor_en": "Hangzhou Ruizhen Pharmaceutical Co., Ltd.",
+    "query_term": "Hangzhou Ruizhen  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "四川济生堂药业有限公司": {
+    "sponsor_en": "Sichuan Jishengtang pharmaceutical co. , ltd.",
+    "query_term": "Sichuan Jishengtang  co. , ltd.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州德亘生物医药有限公司": {
+    "sponsor_en": "Suzhou Degeng Biopharmaceuticals Co., Ltd.",
+    "query_term": "Suzhou Degeng Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Karuna Therapeutics, Inc./ 百时益医药研发（北京）有限公司/ Catalent Pharma Solutions, LLC": {
+    "sponsor_en": "Karuna Therapeutics, Inc. / BPSI Pharmaceutical R&D (Beijing) Co., Ltd. / Catalent Pharma Solutions, LLC",
+    "query_term": "Karuna Therapeutics, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04659161",
+      "NCT05145413",
+      "NCT07204418",
+      "NCT04738123",
+      "NCT02831231"
+    ]
+  },
+  "扬子江药业集团江苏制药股份有限公司": {
+    "sponsor_en": "Yangtze River Pharmaceutical Group Jiangsu Pharmaceutical Co., Ltd.",
+    "query_term": "Yangtze River   Jiangsu  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Developpement/ 赛诺菲（中国）投资有限公司/ Genzyme Ireland Ltd.": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Developpement / Sanofi (China) Investment Co., Ltd. / Genzyme Ireland Ltd.",
+    "query_term": "Sanofi-Aventis Recherche & Developpement",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "普众发现医药科技（上海）有限公司": {
+    "sponsor_en": "Puzhong Discovery Pharmaceutical Technology (Shanghai) Co., Ltd.",
+    "query_term": "Puzhong Discovery   (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
