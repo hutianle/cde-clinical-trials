@@ -14104,5 +14104,64 @@
     "query_term": "Nanjing Sanzhong   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "南京吉迈生物技术有限公司": {
+    "sponsor_en": "Nanjing Jimai Biotechnology Co., Ltd.",
+    "query_term": "Nanjing Jimai  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Boehringer Ingelheim International GmbH/ 勃林格殷格翰(中国)投资有限公司/ Hovione FarmaCiencia SA；Seran BioScience,LLC/ Almac Clinical Services, LLC；Almac Clinical Services, LLC；Boehringer Ingelheim Pharma GmbH & Co. KG": {
+    "sponsor_en": "Boehringer Ingelheim International GmbH / Boehringer Ingelheim (China) Investment Co., Ltd. / Hovione FarmaCiencia SA; Seran BioScience,LLC / Almac Clinical Services, LLC; Almac Clinical Services, LLC; Boehringer Ingelheim Pharma GmbH & Co. KG",
+    "query_term": "Boehringer Ingelheim",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02467478",
+      "NCT03820726",
+      "NCT01669798",
+      "NCT00793793"
+    ]
+  },
+  "Santen Pharmaceutical Co., Ltd./ 参天制药（中国）有限公司/ Santen Pharmaceutical Co., Ltd. Noto Plant": {
+    "sponsor_en": "Santen Pharmaceutical Co., Ltd. / Santen Pharmaceuticals (China) Co., Ltd. / Santen Pharmaceutical Co., Ltd. Noto Plant",
+    "query_term": "Santen  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "山西中医药大学/ 山西医科大学": {
+    "sponsor_en": "Shanxi University of Traditional Chinese Medicine / First Hospital of Shanxi Medical University",
+    "query_term": "Shanxi University of Traditional Chinese Medicine",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "海南葫芦娃药业集团股份有限公司": {
+    "sponsor_en": "Hainan Huluwa Pharmaceutical Group Co., Ltd.",
+    "query_term": "Hainan Huluwa   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "GlaxoSmithKline Research & Development Limited/ 葛兰素史克（中国）投资有限公司/ Glaxo Operations UK Ltd. (trading as Glaxo Wellcome Operations)": {
+    "sponsor_en": "GlaxoSmithKline Research & Development Limited / GlaxoSmithKline (China) Investment Co., Ltd. / Glaxo Operations UK Ltd. (trading as Glaxo Wellcome Operations)",
+    "query_term": "GlaxoSmithKline Research & Development",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "JETEMA, Co., Ltd./ 华东医美生物科技（宁波）有限公司": {
+    "sponsor_en": "JETEMA, Co., Ltd. / Huadong Medical Aesthetics Biotechnology (Ningbo) Co., Ltd.",
+    "query_term": "JETEMA, .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏康缘药业股份有限公司/ 中国药科大学": {
+    "sponsor_en": "Jiangsu Kanion Pharmaceutical Co Ltd / During the two days of visiting from May 27-28, 2021, the delegation of Vland Technical Committee visited two advanced educational institutions and a research institute in Nanjing, China. First stop: China Pharmaceutical University (CPU)",
+    "query_term": "Jiangsu Kanion  Co Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "轶诺（浙江）药业有限公司": {
+    "sponsor_en": "Yinuo (Zhejiang) Pharmaceutical Co., Ltd.",
+    "query_term": "Yinuo (Zhejiang)  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
