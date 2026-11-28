@@ -14229,5 +14229,53 @@
     "query_term": "Zhejiang Zoli  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "济南康众医药科技开发有限公司": {
+    "sponsor_en": "Jinan Kangzhong Pharmaceutical Technology Development Co., Ltd.",
+    "query_term": "Jinan Kangzhong   Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "丽珠集团新北江制药股份有限公司": {
+    "sponsor_en": "Livzon Group Xinbei Jiang Pharmaceutical Co., Ltd.",
+    "query_term": "Livzon  Xinbei Jiang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "辽宁海思科制药有限公司/ 四川海思科制药有限公司/ 海思科医药集团股份有限公司": {
+    "sponsor_en": "Liaoning Hisun Pharmaceutical Co., Ltd. / Sichuan Hisun Pharmaceutical Co., Ltd. / Haisco Pharmaceutical Group Co., Ltd.",
+    "query_term": "Liaoning Hisun  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广西慧宝源医药科技有限公司": {
+    "sponsor_en": "Guangxi Huibaoyuan Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Guangxi Huibaoyuan   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "argenx BV/ 再鼎医药（上海）有限公司/ Patheon Italia S.p.A.": {
+    "sponsor_en": "argenx BV / Zai Lab (Shanghai) Co., Ltd. / Patheon Italia S.p.A.",
+    "query_term": "argenx BV",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Novartis Pharma AG/ 诺华（中国）生物医学研究有限公司/ Advanced Accelerator Applications (Italy) S.R.L.；Advanced Accelerator Applications Ibérica, S.L.U.": {
+    "sponsor_en": "Novartis Pharma AG / Novartis (China) BioMedical Research Co., Ltd. / Advanced Accelerator Applications (Italy) S.R.L.; Advanced Accelerator Applications Ibérica, S.L.U.",
+    "query_term": "Novartis",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT07801495",
+      "NCT02513667",
+      "NCT01034072",
+      "NCT04603495",
+      "NCT02325739"
+    ]
+  },
+  "杭州中美华东制药有限公司/ 华东医药（西安）博华制药有限公司": {
+    "sponsor_en": "Hangzhou Sino-American Huadong Pharmaceutical Co., Ltd. / Huadong Medicine (Xi'an) Bohua Pharmaceutical Co., Ltd.",
+    "query_term": "Hangzhou Sino-American Huadong  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
