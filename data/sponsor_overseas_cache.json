@@ -15104,5 +15104,39 @@
     "query_term": "Bayer AG",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海先博生物科技有限公司": {
+    "sponsor_en": "Shanghai Xianbo Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Xianbo  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Genentech, Inc./ 罗氏（中国）投资有限公司/ Ajinomoto Althea, Inc.": {
+    "sponsor_en": "Genentech, Inc. / Roche (China) Investment Co., Ltd. / Ajinomoto Althea, Inc.",
+    "query_term": "Genentech, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02629744",
+      "NCT00203372",
+      "NCT01545453",
+      "NCT05673876",
+      "NCT02989584"
+    ]
+  },
+  "Astellas Pharma Global Development, Inc./ 安斯泰来（中国）投资有限公司/ Astellas Pharma Inc.": {
+    "sponsor_en": "Astellas Pharma Global Development, Inc. / Astellas (China) Investment Co., Ltd. / Astellas Pharma Inc.",
+    "query_term": "Astellas Pharma Global Development, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02997202",
+      "NCT04942964",
+      "NCT01655043"
+    ]
+  },
+  "复星凯特生物科技有限公司": {
+    "sponsor_en": "Fosun Kite Biotechnology Co., Ltd.",
+    "query_term": "Fosun Kite  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
