@@ -14953,5 +14953,78 @@
     "query_term": "Commave Therapeutics SA",
     "has_us_site": false,
     "us_trials": []
+  },
+  "GlaxoSmithKline Biologicals S.A./ GlaxoSmithKline Biologicals SA/ 葛兰素史克(中国)投资有限公司": {
+    "sponsor_en": "GlaxoSmithKline Biologicals S.A. / GlaxoSmithKline Biologicals SA / GlaxoSmithKline (China) Investment Co., Ltd.",
+    "query_term": "GlaxoSmithKline Biologicals S.A.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01907802"
+    ]
+  },
+  "扬子江药业集团江苏紫龙药业有限公司": {
+    "sponsor_en": "Yangtze River Pharmaceutical Group Jiangsu Zilong Pharmaceutical Co., Ltd.",
+    "query_term": "Yangtze River   Jiangsu Zilong  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "LIB Therapeutics, Inc./ 海森生物医药有限公司/ Ajinomoto Bio-Pharma Services/ Fisher Clinical Services": {
+    "sponsor_en": "LIB Therapeutics, Inc. / Haisen Biopharmaceuticals Co., Ltd. / Ajinomoto Bio-Pharma Services / Fisher Clinical Services",
+    "query_term": "LIB Therapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "LIB Therapeutics, Inc./ 海森生物医药有限公司/ Lyophilization Services of New England Inc./ Fisher Clinical Services": {
+    "sponsor_en": "LIB Therapeutics, Inc. / Haisen Biopharmaceuticals Co., Ltd. / Lyophilization Services of New England Inc. / Fisher Clinical Services",
+    "query_term": "LIB Therapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "重庆派金生物科技有限公司/ 杭州远大生物制药有限公司": {
+    "sponsor_en": "Chongqing Paijin Biotechnology Co., Ltd. / Hangzhou Yuanda Biopharmaceutical Co., Ltd.",
+    "query_term": "Chongqing Paijin  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "——/ 勃林格殷格翰(中国)投资有限公司": {
+    "sponsor_en": "—— / Boehringer Ingelheim (China) Investment Co., Ltd.",
+    "query_term": "Boehringer Ingelheim",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02467478",
+      "NCT03820726",
+      "NCT01669798",
+      "NCT00793793"
+    ]
+  },
+  "泰州复旦张江药业有限公司": {
+    "sponsor_en": "Taizhou Fudan-Zhangjiang Pharmaceutical Co., Ltd.",
+    "query_term": "Taizhou Fudan-Zhangjiang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "四川康德赛医疗科技有限公司": {
+    "sponsor_en": "Sichuan Kangsai Medical Technology Co., Ltd.",
+    "query_term": "Sichuan Kangsai Medical  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Kadmon Pharmaceuticals, LLC/ 赛诺菲（中国）投资有限公司/ UPM Pharmaceuticals, Inc./ Pharma Packaging Solutions, LLC dba Tjoapack, LLC": {
+    "sponsor_en": "Kadmon Pharmaceuticals, LLC / Sanofi (China) Investment Co., Ltd. / UPM Pharmaceuticals, Inc. / Pharma Packaging Solutions, LLC dba Tjoapack, LLC",
+    "query_term": "Kadmon , LLC",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Seagen Inc./ 艾昆纬医药科技（上海）有限公司/ BSP Pharmaceuticals S.p.A.": {
+    "sponsor_en": "Seagen Inc. / IQVIA Pharmaceutical Technology (Shanghai) Co., Ltd. / BSP Pharmaceuticals S.p.A.",
+    "query_term": "Seagen Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01807598",
+      "NCT03587844",
+      "NCT05414500",
+      "NCT02614794",
+      "NCT00655837"
+    ]
   }
 }
