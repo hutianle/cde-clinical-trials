@@ -14801,5 +14801,29 @@
     "query_term": "Hunan Zhongjia  Development .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "AstraZeneca AB/ AstraZeneca Pharmaceuticals LP/ AstraZeneca UK Ltd./ 阿斯利康投资（中国）有限公司": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Pharmaceuticals LP / AstraZeneca UK Ltd. / AstraZeneca Investment (China) Co., Ltd.",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "科弈（浙江）药业科技有限公司": {
+    "sponsor_en": "Keyi (Zhejiang) Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Keyi (Zhejiang)   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州晟济药业有限公司": {
+    "sponsor_en": "Suzhou Shengji Pharmaceutical Co., Ltd.",
+    "query_term": "Suzhou Shengji  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Salubris Biotherapeutics, Inc./ 深圳信立泰药业股份有限公司/ Cangene BioPharma, LLC./ PCI Pharma Services": {
+    "sponsor_en": "Salubris Biotherapeutics, Inc. / Shenzhen Xinlitai Pharmaceutical Co., Ltd. / Cangene BioPharma, LLC. / PCI Pharma Services",
+    "query_term": "Salubris Biotherapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
