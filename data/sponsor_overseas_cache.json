@@ -15138,5 +15138,70 @@
     "query_term": "Fosun Kite  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Regeneron Pharmaceuticals, Inc./ 再鼎医药（上海）有限公司/ Catalent Indiana, LLC": {
+    "sponsor_en": "Regeneron Pharmaceuticals, Inc. / Zai Lab (Shanghai) Co., Ltd. / Catalent Indiana, LLC",
+    "query_term": "Regeneron , Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Regeneron Pharmaceuticals, Inc./ 再鼎医药（上海）有限公司/ Curia (Scotland) Limited": {
+    "sponsor_en": "Regeneron Pharmaceuticals, Inc. / Zai Lab (Shanghai) Co., Ltd. / Curia (Scotland) Limited",
+    "query_term": "Regeneron , Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Dyax Corp./ Catalent Indiana LLC/ Sharp Corporation/ 百深生物科技（上海）有限公司": {
+    "sponsor_en": "Dyax Corp. / Catalent Indiana LLC / Sharp Corporation / Baishen Biotechnology (Shanghai) Co., Ltd.",
+    "query_term": "Dyax Corp.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01036659",
+      "NCT01832896",
+      "NCT01923207",
+      "NCT02586805"
+    ]
+  },
+  "清远市图微安创科技开发有限公司": {
+    "sponsor_en": "Qingyuan Tuwei Anchuang Technology Development Co., Ltd.",
+    "query_term": "Qingyuan Tuwei Anchuang  Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏康禾生物制药有限公司": {
+    "sponsor_en": "Jiangsu Kanghe Biopharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Kanghe  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "诺灵生物医药科技（杭州）有限公司": {
+    "sponsor_en": "Norling Biopharmaceutical Technology (Hangzhou) Co., Ltd.",
+    "query_term": "Norling   (Hangzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中国科学院上海药物研究所/ 扬子江药业集团有限公司": {
+    "sponsor_en": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences / Yangtze River Pharmaceutical Group Co., Ltd.",
+    "query_term": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "湖南方盛制药股份有限公司": {
+    "sponsor_en": "Hunan Fangsheng Pharmaceutical Co., Ltd.",
+    "query_term": "Hunan Fangsheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AstraZeneca AB/ 阿斯利康全球研发（中国）有限公司/ Patheon Pharmaceuticals Inc.": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Global R&D (China) Co., Ltd. / Patheon Pharmaceuticals Inc.",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州力鑫生物科技有限公司": {
+    "sponsor_en": "Guangzhou Lixin Biotechnology Co., Ltd.",
+    "query_term": "Guangzhou Lixin  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
