@@ -4,7 +4,7 @@
 > - **US Site Signal (`us_site`):** Confirmed clinical trial with sites in the United States registered on ClinicalTrials.gov (API v2).
 > - **Dual Filing Signal (`dual_filing`):** CDE Class 1 innovative candidate in Phase II/III with international trial registration identifier.
 > - **Manual BD Columns:** FDA IND/Orphan Drug designations and recent licensing/financing news are reserved as manual diligence fields.
-> - **Generated Date:** 2026-11-29 | **Identified High-Priority Sponsors:** 236
+> - **Generated Date:** 2026-11-29 | **Identified High-Priority Sponsors:** 237
 
 | # | Sponsor (English) | Sponsor (Chinese) | Overseas Signal(s) | China CDE Trial(s) | US Trial NCT(s) | FDA IND / Orphan Status | Licensing / Financing News | Priority |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -244,6 +244,7 @@
 | 234 | Chengdu Kanghong Pharmaceutical group co Ltd / Chengdu Push Pharmaceutical Co., Ltd. | 成都康弘药业集团股份有限公司/ 成都普什制药有限公司 | US Trial Site | CTR20243165 | NCT03577899, NCT03630952 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 235 | Boehringer Ingelheim International GmbH / Boehringer Ingelheim (China) Investment Co., Ltd. / Corden Pharma GmbH; Boehringer Ingelheim Pharma GmbH & Co. KG | Boehringer Ingelheim International GmbH/ 勃林格殷格翰(中国)投资有限公司/ Corden Pharma GmbH; Boehringer Ingelheim Pharma GmbH & Co. KG | US Trial Site | CTR20242929 | NCT02467478, NCT03820726 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 236 | Novo Nordisk A/S, Denmark / Novo Nordisk (China) Pharmaceuticals Co., Ltd. / Vetter-Pharma Fertigung GmbH & Co. KG | 丹麦诺和诺德公司/ 诺和诺德（中国）制药有限公司/ Vetter-Pharma Fertigung GmbH & Co. KG | US Trial Site | CTR20243145 | NCT07207811, NCT07855133 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
+| 237 | Keros Therapeutics, Inc. / Shanghai Hansoh Biopharmaceuticals Co., Ltd. / Patheon Italia S.P.A | Keros Therapeutics, Inc./ 上海翰森生物医药科技有限公司/ Patheon Italia S.P.A | US Trial Site | CTR20242732 | NCT06846710, NCT06892379 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 
 ### Strategic BD Guidance:
 1. **Cross-Border Licensing:** Sponsors with active US clinical trials have existing regulatory momentum and overseas clinical operations.
