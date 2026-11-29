@@ -14825,5 +14825,26 @@
     "query_term": "Salubris Biotherapeutics, Inc.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "则正（上海）生物科技有限公司": {
+    "sponsor_en": "Zezheng (Shanghai) Biotechnology Co., Ltd.",
+    "query_term": "Zezheng (Shanghai)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "深圳微芯生物科技股份有限公司/ 成都微芯药业有限公司": {
+    "sponsor_en": "Shenzhen Chipscreen Biosciences Co., Ltd. / Chengdu Microcore Pharmaceutical Co., Ltd.",
+    "query_term": "Shenzhen Chipscreen Biosciences .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Merck Healthcare KGaA/ 默克雪兰诺（北京）医药研发有限公司/ Aptuit (Verona) Srl/ Fisher Clinical Services Inc.": {
+    "sponsor_en": "Merck Healthcare KGaA / Merck Serono (Beijing) Pharmaceutical R&D Co., Ltd. / Aptuit (Verona) Srl / Fisher Clinical Services Inc.",
+    "query_term": "Merck Healthcare KGaA",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03905148",
+      "NCT05540327"
+    ]
   }
 }
