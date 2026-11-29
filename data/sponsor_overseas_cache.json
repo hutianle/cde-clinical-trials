@@ -14783,5 +14783,23 @@
     "query_term": "Guangzhou Zhiyao  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "河南省新谊药业股份有限公司/ 北京继发堂中药研究所": {
+    "sponsor_en": "Henan Xinyi Pharmaceutical Co., Ltd. / Beijing Jifutang Chinese Medicine Research Institute",
+    "query_term": "Henan Xinyi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海莱馥医疗科技有限公司": {
+    "sponsor_en": "Shanghai Life Medical Technology Co., Ltd.",
+    "query_term": "Shanghai Life Medical  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "湖南中嘉药物开发有限公司": {
+    "sponsor_en": "Hunan Zhongjia Pharmaceutical Development Co., Ltd.",
+    "query_term": "Hunan Zhongjia  Development .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
