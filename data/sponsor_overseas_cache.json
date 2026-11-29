@@ -14906,5 +14906,28 @@
     "query_term": "Shanghai Puyo Biopharmaceuticals .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海天泽云泰生物医药有限公司/ 上海泰昶生物技术有限公司": {
+    "sponsor_en": "Shanghai Tianze Yuntai Biopharmaceuticals Co., Ltd. / Shanghai Taichang Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Tianze Yuntai Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海博唯生物科技有限公司": {
+    "sponsor_en": "Shanghai Bowei Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Bowei  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Eli Lilly and Company/ 礼来苏州制药有限公司/ Vetter Development Services USA, Inc.": {
+    "sponsor_en": "Eli Lilly and Company / Lilly Suzhou Pharmaceutical Co.,Ltd / Vetter Development Services USA, Inc.",
+    "query_term": "Eli Lilly",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06908707",
+      "NCT01825889",
+      "NCT00682448",
+      "NCT04294147"
+    ]
   }
 }
