@@ -14696,5 +14696,44 @@
     "query_term": "ShenZhenJunShengTai Bio JiShu .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "西洲医药科技（浙江）有限公司/ 浙江北生药业汉生制药有限公司": {
+    "sponsor_en": "Xizhou Pharmaceutical Technology (Zhejiang) Co., Ltd. / Zhejiang Beisheng Pharmaceutical Hansheng Pharmaceutical Co., Ltd.",
+    "query_term": "Xizhou   (Zhejiang) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi Pasteur Inc./ 深圳赛诺菲巴斯德生物制品有限公司/ Sanofi Pasteur": {
+    "sponsor_en": "Sanofi Pasteur Inc. / Sanofi Pasteur Biologics (Shenzhen) Co., Ltd. / Sanofi Pasteur",
+    "query_term": "Sanofi Pasteur Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海辉启生物医药科技有限公司": {
+    "sponsor_en": "Shanghai Huiqi Biomedical Technology Co., Ltd.",
+    "query_term": "Shanghai Huiqi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京人福军威医药技术开发有限公司": {
+    "sponsor_en": "Beijing Humanwell Junwei Pharmaceutical Technology Development Co., Ltd.",
+    "query_term": "Humanwell",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Recordati Rare Diseases/ 锐康迪（北京）医药有限公司/ Laboratoires BTT": {
+    "sponsor_en": "Recordati Rare Diseases / Ricon (Beijing) Pharmaceutical Co., Ltd. / Laboratoires BTT",
+    "query_term": "Recordati Rare Diseases",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04975555",
+      "NCT07247058"
+    ]
+  },
+  "华润双鹤药业股份有限公司": {
+    "sponsor_en": "China Resources Double-Crane Pharmaceutical Co.,Ltd. (CR Double-Crane)",
+    "query_term": "China Resources Double-Crane  . (CR Double-Crane)",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
