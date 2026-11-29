@@ -14625,5 +14625,29 @@
       "NCT06892379",
       "NCT02981108"
     ]
+  },
+  "Alexion Pharmaceuticals Inc./ 阿斯利康全球研发（中国）有限公司/ Alexion Pharma International Operations Limited (AAMF)": {
+    "sponsor_en": "Alexion Pharmaceuticals Inc. / AstraZeneca Global R&D (China) Co., Ltd. / Alexion Pharma International Operations Limited (AAMF)",
+    "query_term": "Alexion  Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京正科医药股份有限公司/ 江西科伦药业有限公司": {
+    "sponsor_en": "Nanjing Zhengke Pharmaceutical Co., Ltd. / Jiangxi Kelun Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Zhengke  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏柯菲平医药股份有限公司/ 北京京丰制药集团有限公司": {
+    "sponsor_en": "Jiangsu Kefeiping Pharmaceutical Co., Ltd. / Beijing Jingfeng Pharmaceutical Group Co., Ltd.",
+    "query_term": "Jiangsu Kefeiping  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Amgen Inc./ 安进生物技术咨询（上海）有限公司/ Amgen Inc.；Patheon Inc.": {
+    "sponsor_en": "Amgen Inc. / Amgen Biotechnology Consulting (Shanghai) Co., Ltd. / Amgen Inc.; Patheon Inc.",
+    "query_term": "Amgen Inc.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
