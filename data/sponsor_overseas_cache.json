@@ -14747,5 +14747,41 @@
     "query_term": "Yunnan  Research Institute",
     "has_us_site": false,
     "us_trials": []
+  },
+  "江西山香药业有限公司": {
+    "sponsor_en": "Jiangxi Shanxiang Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangxi Shanxiang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AstraZeneca AB/ 阿斯利康全球研发（中国）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG.": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Global R&D (China) Co., Ltd. / Vetter Pharma-Fertigung GmbH & Co. KG.",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "BioLineRx Ltd./ 广州誉衡生物科技有限公司/ BioConnection B. V.": {
+    "sponsor_en": "BioLineRx Ltd. / Guangzhou Yuheng Biotechnology Co., Ltd. / BioConnection B. V.",
+    "query_term": "BioLineRx Ltd.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京恒道医药科技股份有限公司/ 合肥华威药业有限公司/ 扬州中宝药业股份有限公司": {
+    "sponsor_en": "Nanjing Hengdao Pharmaceutical Technology Co., Ltd. / Hefei Huawai Pharmaceutical Co., Ltd. / Yangzhou Zhongbao Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Hengdao   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "睿健医药科技（苏州）有限公司/ 武汉睿健医药科技有限公司": {
+    "sponsor_en": "Ruijian Pharmaceutical Technology (Suzhou) Co., Ltd. / Wuhan Ruijian Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Ruijian   (Suzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州智耀生物科技有限公司": {
+    "sponsor_en": "Guangzhou Zhiyao Biotechnology Co., Ltd.",
+    "query_term": "Guangzhou Zhiyao  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
