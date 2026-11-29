@@ -14649,5 +14649,52 @@
     "query_term": "Amgen Inc.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "CLINIGEN HEALTHCARE LIMITED/ 苏州沙砾生物科技有限公司/ Boehringer Ingelheim Pharma GmbH & Co KG": {
+    "sponsor_en": "CLINIGEN HEALTHCARE LIMITED / Suzhou Shali Biotechnology Co., Ltd. / Boehringer Ingelheim Pharma GmbH & Co KG",
+    "query_term": "Boehringer Ingelheim",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02467478",
+      "NCT03820726",
+      "NCT01669798",
+      "NCT00793793"
+    ]
+  },
+  "上海济煜医药科技有限公司": {
+    "sponsor_en": "Shanghai Jiyu Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Jiyu   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏和晨药业有限公司/ 天津金耀集团河北永光制药有限公司": {
+    "sponsor_en": "Jiangsu Hecheng Pharmaceutical Co., Ltd. / Tianjin JinYaoJiTuanHeBeiYongGuang Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Hecheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "丹麦诺和诺德公司/ 诺和诺德（中国）制药有限公司/ Catalent CTS, LLC": {
+    "sponsor_en": "Novo Nordisk A/S, Denmark / Novo Nordisk (China) Pharmaceuticals Co., Ltd. / Catalent CTS, LLC",
+    "query_term": "Novo Nordisk A",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT07207811",
+      "NCT07855133",
+      "NCT01919489",
+      "NCT01076647",
+      "NCT04760626"
+    ]
+  },
+  "安帝康（无锡）生物科技有限公司": {
+    "sponsor_en": "AnDiKang (WuXi) Biotechnology Co., Ltd.",
+    "query_term": "AnDiKang (WuXi)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "深圳君圣泰生物技术有限公司": {
+    "sponsor_en": "ShenZhenJunShengTai Bio JiShu Co., Ltd.",
+    "query_term": "ShenZhenJunShengTai Bio JiShu .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
