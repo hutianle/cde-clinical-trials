@@ -14502,5 +14502,46 @@
     "query_term": "Bijiutang (Guangdong)   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Gilead Sciences Ireland UC/ Gilead Sciences Inc./ 吉利德(上海)医药科技有限公司": {
+    "sponsor_en": "Gilead Sciences Ireland UC / Gilead Sciences Inc. / Gilead (Shanghai) Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Gilead Sciences Ireland UC",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Boehringer Ingelheim International GmbH/ 勃林格殷格翰(中国)投资有限公司/ Corden Pharma GmbH; Boehringer Ingelheim Pharma GmbH & Co. KG": {
+    "sponsor_en": "Boehringer Ingelheim International GmbH / Boehringer Ingelheim (China) Investment Co., Ltd. / Corden Pharma GmbH; Boehringer Ingelheim Pharma GmbH & Co. KG",
+    "query_term": "Boehringer Ingelheim",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02467478",
+      "NCT03820726",
+      "NCT01669798",
+      "NCT00793793"
+    ]
+  },
+  "美杰赛尔（北京）生物科技有限公司": {
+    "sponsor_en": "Majesril (Beijing) Biotechnology Co., Ltd.",
+    "query_term": "Majesril (Beijing)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广东新南方青蒿药业股份有限公司/ 广州中医药大学科技产业园有限公司": {
+    "sponsor_en": "Guangdong New South Artemisia Pharmaceutical Co., Ltd. / Guangzhou University of Chinese Medicine Science and Technology Industrial Park Co., Ltd.",
+    "query_term": "Guangdong New South Artemisia  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "兆科（广州）肿瘤药物有限公司/ 无锡药明生物技术股份有限公司": {
+    "sponsor_en": "Zhaoke (Guangzhou) Oncology Drug Co., Ltd. / Wuxi Apptec Biological Co., Ltd.",
+    "query_term": "Zhaoke (Guangzhou) Oncology Drug .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Pharma Mar, S.A/ GP Pharm,SA/ 山东绿叶制药有限公司": {
+    "sponsor_en": "Pharma Mar, S.A / GP Pharm,SA / Shandong Lu Ye Pharmaceutical Co., Ltd.",
+    "query_term": "Pharma Mar, S.A",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
