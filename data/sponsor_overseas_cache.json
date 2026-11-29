@@ -14870,5 +14870,41 @@
     "query_term": "Guangzhou Zaiji Medical  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "四川省中医药科学院（四川省中药研究所）": {
+    "sponsor_en": "Sichuan Academy of Chinese Medical Sciences (Sichuan Institute of Chinese Medicine)",
+    "query_term": "Sichuan Academy of Chinese Medical Sciences (Sichuan Institute of Chinese Medicine)",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都倍特新启生物医药有限责任公司": {
+    "sponsor_en": "Chengdu Better New Start Biopharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Better New Start  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "杭州北斗生物技术有限公司": {
+    "sponsor_en": "Hangzhou Beidou Biotechnology Co., Ltd.",
+    "query_term": "Hangzhou Beidou  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Actelion Pharmaceuticals Ltd/ 强生（中国）投资有限公司/ Penn Pharmaceutical Services Limited/ Janssen Pharmaceutica NV, Division Janssen Research & Development; Fisher Clinical Services GmbH; Fisher Clinical Services; Catalent CTS, LLC; Catalent Pharma Solutions LLC.; Catalent Germany Schorndorf GmbH": {
+    "sponsor_en": "Actelion Pharmaceuticals Ltd / Johnson & Johnson (China) Investment Co., Ltd. / Penn Pharmaceutical Services Limited / Janssen Pharmaceutica NV, Division Janssen Research & Development; Fisher Clinical Services GmbH; Fisher Clinical Services; Catalent CTS, LLC; Catalent Pharma Solutions LLC.; Catalent Germany Schorndorf GmbH",
+    "query_term": "Actelion  Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "辉县市百泉中医药研究开发有限责任公司": {
+    "sponsor_en": "Huixian Baiquan Traditional Chinese Medicine Research and Development Co., Ltd.",
+    "query_term": "Huixian Baiquan Traditional Chinese Medicine Research and Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海普佑生物医药有限公司": {
+    "sponsor_en": "Shanghai Puyo Biopharmaceuticals Co., Ltd.",
+    "query_term": "Shanghai Puyo Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
