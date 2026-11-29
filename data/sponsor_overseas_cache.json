@@ -15026,5 +15026,41 @@
       "NCT02614794",
       "NCT00655837"
     ]
+  },
+  "GlaxoSmithKline Research & Development Limited/ 葛兰素史克（中国）投资有限公司/ GlaxoSmithKline LLC": {
+    "sponsor_en": "GlaxoSmithKline Research & Development Limited / GlaxoSmithKline (China) Investment Co., Ltd. / GlaxoSmithKline LLC",
+    "query_term": "GlaxoSmithKline Research & Development",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "联邦生物科技（珠海横琴）有限公司/ 珠海联邦制药股份有限公司": {
+    "sponsor_en": "Federal Biotechnology (Zhuhai Hengqin) Co., Ltd. / Zhuhai United Laboratories Co., Ltd.",
+    "query_term": "Federal  (Zhuhai Hengqin) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海医药集团股份有限公司/ 常州制药厂有限公司": {
+    "sponsor_en": "Shanghai Pharmaceutical Group Co., Ltd. / Changzhou Pharmaceutical Factory Co., Ltd.",
+    "query_term": "Shanghai   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏华泰晨光药业有限公司": {
+    "sponsor_en": "Jiangsu Huatai Chenguang Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Huatai Chenguang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海交联药物研发有限公司": {
+    "sponsor_en": "Shanghai Jiaolian Pharmaceutical Research and Development Co., Ltd.",
+    "query_term": "Shanghai Jiaolian  Research and Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-aventis groupe/ 赛诺菲（中国）投资有限公司/ Sanofi Winthrop Industrie": {
+    "sponsor_en": "Sanofi-aventis groupe / Sanofi (China) Investment Co., Ltd. / Sanofi Winthrop Industrie",
+    "query_term": "Sanofi-aventis groupe",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
