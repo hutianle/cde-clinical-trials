@@ -14543,5 +14543,23 @@
     "query_term": "Pharma Mar, S.A",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Telix International Pty Ltd/ 远大医药（中国）有限公司/ JFE Engineering Corporation": {
+    "sponsor_en": "Telix International Pty Ltd / Grand Pharmaceutical (China) Co., Ltd. / JFE Engineering Corporation",
+    "query_term": "Telix International Pty Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "安立玺荣（上海）生物医药科技有限公司": {
+    "sponsor_en": "Anlixir (Shanghai) Biomedicine Technology Co., Ltd.",
+    "query_term": "Anlixir (Shanghai) Biomedicine  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "丹诺医药（苏州)有限公司": {
+    "sponsor_en": "Danuo Pharmaceutical (Suzhou) Co., Ltd.",
+    "query_term": "Danuo  (Suzhou) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
