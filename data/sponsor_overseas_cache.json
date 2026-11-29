@@ -15062,5 +15062,47 @@
     "query_term": "Sanofi-aventis groupe",
     "has_us_site": false,
     "us_trials": []
+  },
+  "来凯医药科技（上海）有限公司": {
+    "sponsor_en": "Laike Medical Technology (Shanghai) Co., Ltd.",
+    "query_term": "Laike Medical  (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京艺妙医疗科技有限公司": {
+    "sponsor_en": "Beijing Yimiao Medical Technology Co., Ltd.",
+    "query_term": "Beijing Yimiao Medical  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "合源生物科技（天津）有限公司": {
+    "sponsor_en": "Heyuan Biotechnology (Tianjin) Co., Ltd.",
+    "query_term": "Heyuan  (Tianjin) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "山东华铂凯盛生物科技有限公司/ 津药永光（河北）制药有限公司": {
+    "sponsor_en": "Shandong Huabo Kaisheng Biotechnology Co., Ltd. / Jinyao Yongguang (Hebei) Pharmaceutical Co., Ltd.",
+    "query_term": "Shandong Huabo Kaisheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏慧聚药业股份有限公司": {
+    "sponsor_en": "Jiangsu Huiju Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Huiju  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广东中科药物研究有限公司": {
+    "sponsor_en": "Guangdong Zhongke Pharmaceutical Research Co., Ltd.",
+    "query_term": "Guangdong Zhongke  Research .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bayer AG/ 拜耳医药保健有限公司/ Catalent Indiana, LLC": {
+    "sponsor_en": "Bayer AG / Bayer Healthcare, LLC / Catalent Indiana, LLC",
+    "query_term": "Bayer AG",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
