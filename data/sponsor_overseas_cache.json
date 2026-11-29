@@ -14929,5 +14929,29 @@
       "NCT00682448",
       "NCT04294147"
     ]
+  },
+  "浙江奥翔药业股份有限公司/ 杭州澳亚生物技术股份有限公司": {
+    "sponsor_en": "Zhejiang Aoxing Pharmaceutical Co., Ltd. / Hangzhou Aoya Biotechnology Co., Ltd.",
+    "query_term": "Zhejiang Aoxing  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Vera Therapeutics, Inc./ 天津开心生活科技有限公司/ 默克雪兰诺股份有限公司/ Almac Clinical Services": {
+    "sponsor_en": "Vera Therapeutics, Inc. / Tianjin Kaixin Life Technology Co., Ltd. / Merck Serono Co., Ltd. / Almac Clinical Services",
+    "query_term": "Vera Therapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bayer AG/ 拜耳医药保健有限公司/ Corden Pharma GmbH, Plankstadt": {
+    "sponsor_en": "Bayer AG / Bayer Healthcare, LLC / Corden Pharma GmbH, Plankstadt",
+    "query_term": "Bayer AG",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Commave Therapeutics SA/ 上海爱科百发生物医药技术股份有限公司/ Catalent Greenville, Inc.": {
+    "sponsor_en": "Commave Therapeutics SA / Shanghai Epibio Therapeutics Co., Ltd. / Catalent Greenville, Inc.",
+    "query_term": "Commave Therapeutics SA",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
