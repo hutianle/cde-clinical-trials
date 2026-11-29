@@ -14735,5 +14735,17 @@
     "query_term": "China Resources Double-Crane  . (CR Double-Crane)",
     "has_us_site": false,
     "us_trials": []
+  },
+  "武汉药谷科技开发有限公司": {
+    "sponsor_en": "Wuhan Yaogu Technology Development Co., Ltd.",
+    "query_term": "Wuhan Yaogu  Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "云南省药物研究所": {
+    "sponsor_en": "Yunnan Pharmaceutical Research Institute",
+    "query_term": "Yunnan  Research Institute",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
