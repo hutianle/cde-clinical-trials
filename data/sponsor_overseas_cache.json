@@ -15335,5 +15335,23 @@
     "query_term": "Incyte Biosciences Distribution B.V.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海延安药业（湖北）有限公司": {
+    "sponsor_en": "Shanghai Yan'an Pharmaceutical (Hubei) Co., Ltd.",
+    "query_term": "Shanghai Yan'an  (Hubei) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江优诺金生物工程有限公司": {
+    "sponsor_en": "Zhejiang Younuojin Bioengineering Co., Ltd.",
+    "query_term": "Zhejiang Younuojin Bioengineering .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "绿十字（中国）生物制品有限公司": {
+    "sponsor_en": "Green Cross (China) Biological Products Co., Ltd.",
+    "query_term": "Green Cross (China) Biological Products .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
