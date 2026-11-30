@@ -4,7 +4,7 @@
 > - **US Site Signal (`us_site`):** Confirmed clinical trial with sites in the United States registered on ClinicalTrials.gov (API v2).
 > - **Dual Filing Signal (`dual_filing`):** CDE Class 1 innovative candidate in Phase II/III with international trial registration identifier.
 > - **Manual BD Columns:** FDA IND/Orphan Drug designations and recent licensing/financing news are reserved as manual diligence fields.
-> - **Generated Date:** 2026-11-30 | **Identified High-Priority Sponsors:** 253
+> - **Generated Date:** 2026-11-30 | **Identified High-Priority Sponsors:** 254
 
 | # | Sponsor (English) | Sponsor (Chinese) | Overseas Signal(s) | China CDE Trial(s) | US Trial NCT(s) | FDA IND / Orphan Status | Licensing / Financing News | Priority |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -261,6 +261,7 @@
 | 251 | Merck Sharp & Dohme LLC, a subsidiary of Merck & Co., Inc. / Merck Research Laboratories (China) Co., Ltd. / Catalent CTS, LLC; Patheon France S.A.S. / Merck Sharp & Dohme LLC | Merck Sharp & Dohme LLC, a subsidiary of Merck & Co., Inc./ 默沙东研发（中国）有限公司/ Catalent CTS, LLC; Patheon France S.A.S./ Merck Sharp & Dohme LLC | US Trial Site | CTR20241240 | NCT00310518, NCT00622063 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 252 | Zhejiang Borui Biopharmaceuticals Co., Ltd. / Hisun Biopharmaceutical Co., Ltd. / Chengdu Enmu Biotechnology Co., Ltd. | 浙江博锐生物制药有限公司/ 海正生物制药有限公司/ 成都恩沐生物科技有限公司 | US Trial Site | CTR20241410 | NCT02087917, NCT01733082 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 253 | Bristol-Myers Squibb Company / Bristol Myers Squibb (China) Investment Co., Ltd. / Quotient Sciences - Philadelphia, LLC / Bristol Myers Squibb Co. ; Fisher Clinical Services Inc | Bristol-Myers Squibb Company/ 百时美施贵宝（中国）投资有限公司/ Quotient Sciences - Philadelphia, LLC/ Bristol Myers Squibb Co. ; Fisher Clinical Services Inc | US Trial Site | CTR20241286 | NCT07115745 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
+| 254 | Merck Sharp & Dohme LLC / Merck Research Laboratories (China) Co., Ltd. / Patheon Italia S.P.A. / Patheon Manufacturing Services, LLC | Merck Sharp & Dohme LLC/ 默沙东研发（中国）有限公司/ Patheon Italia S.P.A./ Patheon Manufacturing Services, LLC | US Trial Site | CTR20241087 | NCT00310518, NCT03190213 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 
 ### Strategic BD Guidance:
 1. **Cross-Border Licensing:** Sponsors with active US clinical trials have existing regulatory momentum and overseas clinical operations.

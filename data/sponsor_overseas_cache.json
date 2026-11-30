@@ -15716,5 +15716,53 @@
     "query_term": "Compo   (Hefei) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "派格生物医药（苏州）股份有限公司": {
+    "sponsor_en": "Perrigo (Suzhou) Co., Ltd.",
+    "query_term": "Perrigo (Suzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海医药集团股份有限公司/ 上海医药集团（本溪）北方药业有限公司": {
+    "sponsor_en": "Shanghai Pharmaceutical Group Co., Ltd. / Shanghai Pharmaceutical Group (Benxi) Northern Pharmaceutical Co., Ltd.",
+    "query_term": "Shanghai   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州白云山医药集团股份有限公司白云山制药总厂/ 广东华南新药创制中心": {
+    "sponsor_en": "Baiyunshan Pharmaceutical General Factory, Guangzhou Baiyunshan Pharmaceutical Holdings Co., Ltd. / Guangdong Huainan New Drug Development Center",
+    "query_term": "Baiyunshan  General Factory, Guangzhou Baiyunshan   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Merck Sharp & Dohme LLC/ 默沙东研发（中国）有限公司/ Patheon Italia S.P.A./ Patheon Manufacturing Services, LLC": {
+    "sponsor_en": "Merck Sharp & Dohme LLC / Merck Research Laboratories (China) Co., Ltd. / Patheon Italia S.P.A. / Patheon Manufacturing Services, LLC",
+    "query_term": "Merck Sharp & Dohme LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT00310518",
+      "NCT03190213",
+      "NCT01718860",
+      "NCT06203210",
+      "NCT00988364"
+    ]
+  },
+  "国药集团国瑞药业有限公司": {
+    "sponsor_en": "Sinopharm Group Guorui Pharmaceutical Co., Ltd.",
+    "query_term": "Sinopharm  Guorui  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司/ Aptuit (Verona) Srl.；SANOFI-AVENTIS RECHERCHE & DEVELOPPEMENT/ SANOFI-AVENTIS RECHERCHE & DEVELOPPEMENT；Fisher Clinical Services Inc.": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Développement / Sanofi (China) Investment Co., Ltd. / Aptuit (Verona) Srl.; SANOFI-AVENTIS RECHERCHE & DEVELOPPEMENT / SANOFI-AVENTIS RECHERCHE & DEVELOPPEMENT; Fisher Clinical Services Inc.",
+    "query_term": "Sanofi-Aventis Recherche & Développement",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州瑞安生物科技有限公司/ 苏州康聚生物科技有限公司": {
+    "sponsor_en": "Suzhou Ruian Biotechnology Co., Ltd. / Suzhou Kangju Biotechnology Co., Ltd.",
+    "query_term": "Suzhou Ruian  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
