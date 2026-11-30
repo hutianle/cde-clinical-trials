@@ -15953,5 +15953,39 @@
     "has_us_site": false,
     "us_trials": [],
     "query_term": "N"
+  },
+  "Novartis Pharma AG/ 诺华（中国）生物医学研究有限公司/ Novartis Gene Therapies, Inc.": {
+    "sponsor_en": "Novartis Pharma AG / Novartis (China) BioMedical Research Co., Ltd. / Novartis Gene Therapies, Inc.",
+    "query_term": "Novartis",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05368818",
+      "NCT01487460",
+      "NCT06639282"
+    ]
+  },
+  "徐诺药业（南京）有限公司": {
+    "sponsor_en": "XuNuo Pharmaceutical ( Nanjing ) Co., Ltd.",
+    "query_term": "XuNuo  ( Nanjing ) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Takeda Pharmaceuticals U.S.A., Inc./ 武田（中国）国际贸易有限公司/ Catalent CTS, LLC": {
+    "sponsor_en": "Takeda Pharmaceuticals U.S.A., Inc. / Takeda (China) International Trading Co., Ltd. / Catalent CTS, LLC",
+    "query_term": "Takeda  U.S.A., Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "argenx BV/ 再鼎医药（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG/ 初级包装厂：Vetter Pharma-Fertigung GmbH & Co. KG；次级包装厂：Vetter Pharma-Fertigung GmbH & Co. KG": {
+    "sponsor_en": "argenx BV / Zai Lab (Shanghai) Co., Ltd. / Vetter Pharma-Fertigung GmbH & Co. KG / ChuJiBaoZhuangChang: Vetter Pharma-Fertigung GmbH & Co. KG; CiJiBaoZhuangChang: Vetter Pharma-Fertigung GmbH & Co. KG",
+    "query_term": "argenx BV",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Alexion Pharmaceuticals Inc./ 阿斯利康全球研发（中国）有限公司/ Alexion Pharma International Operations Limited, Alexion Athlone Manufacturing Facility (AAMF)": {
+    "sponsor_en": "Alexion Pharmaceuticals Inc. / AstraZeneca Global R&D (China) Co., Ltd. / Alexion Pharma International Operations Limited, Alexion Athlone Manufacturing Facility (AAMF)",
+    "query_term": "Alexion  Inc.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
