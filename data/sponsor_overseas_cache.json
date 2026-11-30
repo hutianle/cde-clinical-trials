@@ -15311,5 +15311,29 @@
     "query_term": "Zhejiang Plataco   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "合肥恩瑞特药业有限公司/ 合肥医工医药股份有限公司": {
+    "sponsor_en": "Hefei Enretech Pharmaceutical Co., Ltd. / Hefei Medical Engineering Pharmaceutical Co., Ltd.",
+    "query_term": "Hefei Enretech  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "科济生物医药（上海）有限公司": {
+    "sponsor_en": "Kozij Biopharmaceuticals (Shanghai) Co., Ltd.",
+    "query_term": "Kozij Biopharmaceuticals (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "深圳市禾沐基因生物技术有限责任公司": {
+    "sponsor_en": "Shenzhen Hemu Gene Biotechnology Co., Ltd.",
+    "query_term": "Shenzhen Hemu Gene  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Incyte Biosciences Distribution B.V./ 海南康哲美丽科技有限公司/ Tiofarma B.V.": {
+    "sponsor_en": "Incyte Biosciences Distribution B.V. / Hainan Kangzhe Beautiful Technology Co., Ltd. / Tiofarma B.V.",
+    "query_term": "Incyte Biosciences Distribution B.V.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
