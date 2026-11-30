@@ -15987,5 +15987,35 @@
     "query_term": "Alexion  Inc.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "贵州中观生物技术有限公司": {
+    "sponsor_en": "Guizhou Zhongguan Biotechnology Co., Ltd.",
+    "query_term": "Guizhou Zhongguan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海凯屹医药科技有限公司": {
+    "sponsor_en": "Shanghai Kaiyi Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Kaiyi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中润药业有限公司/ 山西普德药业有限公司": {
+    "sponsor_en": "Zhongrun Pharmaceutical Co., Ltd. / Shanxi Pude Pharmaceutical Co., Ltd.",
+    "query_term": "Zhongrun  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州开拓药业股份有限公司": {
+    "sponsor_en": "Suzhou Kintor Pharmaceutical Co., Ltd.",
+    "query_term": "Suzhou Kintor  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海丽珠制药有限公司/ 丽珠集团丽珠医药研究所": {
+    "sponsor_en": "Shanghai Livzon Pharmaceutical Co., Ltd. / Livzon Group Livzon Pharmaceutical Research Institute",
+    "query_term": "Shanghai Livzon  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
