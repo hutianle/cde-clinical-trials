@@ -15227,5 +15227,47 @@
     "query_term": "Shanghai Yingli  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "中国科学院上海药物研究所/ 重庆复创医药研究有限公司": {
+    "sponsor_en": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences / Chongqing Fuchuang Pharmaceutical Research Co., Ltd.",
+    "query_term": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "华兰生物工程股份有限公司": {
+    "sponsor_en": "Hualan Biological Engineering Co., Ltd.",
+    "query_term": "Hualan",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Daiichi Sankyo, Inc./ 阿斯利康投资（中国）有限公司/ Baxter Oncology GmbH": {
+    "sponsor_en": "Daiichi Sankyo, Inc. / AstraZeneca Investment (China) Co., Ltd. / Baxter Oncology GmbH",
+    "query_term": "Daiichi Sankyo, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都金唯科生物科技有限公司": {
+    "sponsor_en": "Chengdu Jinke Biotechnology Co., Ltd.",
+    "query_term": "Chengdu Jinke  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海奥科达医药技术有限公司": {
+    "sponsor_en": "Shanghai Aokeda Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Aokeda   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京鞍石生物科技有限责任公司/ 凯莱英生命科学技术（天津）有限公司": {
+    "sponsor_en": "Beijing Anshi Biotechnology Co., Ltd. / Asymchem Life Science Technology (Tianjin) Co., Ltd.",
+    "query_term": "Beijing Anshi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京布霖生物科技有限公司/ 华夏生生药业（北京）有限公司": {
+    "sponsor_en": "Beijing Blin Biotechnology Co., Ltd. / Huaxia Shengsheng Pharmaceutical (Beijing) Co., Ltd.",
+    "query_term": "Beijing Blin  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
