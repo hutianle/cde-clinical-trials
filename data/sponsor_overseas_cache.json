@@ -15525,5 +15525,29 @@
     "query_term": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
     "has_us_site": false,
     "us_trials": []
+  },
+  "中山康方生物医药有限公司/ 康方药业有限公司": {
+    "sponsor_en": "Zhongshan Kangfang Biomedical Co., Ltd. / CSPC Pharmaceutical Group Limited",
+    "query_term": "Zhongshan Kangfang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "固安鼎泰海规生物科技有限公司": {
+    "sponsor_en": "Gu'an Dingtai Marine Biological Technology Co., Ltd.",
+    "query_term": "Gu'an Dingtai Marine Biological  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "禾伸堂生技股份有限公司/ 北京科林利康医学研究有限公司": {
+    "sponsor_en": "Walsin Lihwa Biotechnology Co., Ltd. / Beijing Covance Medical Research Co., Ltd.",
+    "query_term": "Walsin Lihwa  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Incyte Biosciences Distribution B.V./ 北京诺诚健华医药科技有限公司/ Baxter Oncology GmbH; Incyte Biosciences Technical Operations S.a.r.l.": {
+    "sponsor_en": "Incyte Biosciences Distribution B.V. / Beijing Innocare Pharmaceutical Technology Co., Ltd. / Baxter Oncology GmbH; Incyte Biosciences Technical Operations S.a.r.l.",
+    "query_term": "Incyte Biosciences Distribution B.V.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
