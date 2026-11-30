@@ -15764,5 +15764,75 @@
     "query_term": "Suzhou Ruian  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "AstraZeneca AB/ 阿斯利康投资（中国）有限公司/ 无；无": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Investment (China) Co., Ltd. / &None; &None",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Janssen Research & Development, LLC/ 强生（中国）投资有限公司/ Patheon Manufacturing Services LLC/ Janssen Pharmaceutica, NV；Fisher Clinical Services；Fisher Bioservices；Fisher Clinical Services；Fisher Clinical Services GmbH；Fisher Clinical Services UK Limited; Catalent Pharma Solutions, LLC; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC": {
+    "sponsor_en": "Janssen Research & Development, LLC / Johnson & Johnson (China) Investment Co., Ltd. / Patheon Manufacturing Services LLC / Janssen Pharmaceutica, NV; Fisher Clinical Services; Fisher Bioservices; Fisher Clinical Services; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Catalent Pharma Solutions, LLC; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC",
+    "query_term": "Janssen Research & Development, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01957410",
+      "NCT03251482",
+      "NCT04332523",
+      "NCT01684423",
+      "NCT06194578"
+    ]
+  },
+  "思康睿奇（苏州）药业有限公司": {
+    "sponsor_en": "Sikang Ruiqi (Suzhou) Pharmaceutical Co., Ltd.",
+    "query_term": "Sikang Ruiqi (Suzhou)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "鲁南贝特制药有限公司/ 南京瑞年百思特制药有限公司": {
+    "sponsor_en": "Lunan Better Pharmaceutical Co., Ltd. / Nanjing Runian Best Pharmaceutical Co., Ltd.",
+    "query_term": "Lunan Better  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "礼进生物医药科技（上海）有限公司": {
+    "sponsor_en": "Lijin Biomedical Technology (Shanghai) Co., Ltd.",
+    "query_term": "Lijin   (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Novartis Pharma AG/ 诺华（中国）生物医学研究有限公司/ Hovione FarmaCiencia S.A.": {
+    "sponsor_en": "Novartis Pharma AG / Novartis (China) BioMedical Research Co., Ltd. / Hovione FarmaCiencia S.A.",
+    "query_term": "Novartis",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05368818",
+      "NCT01487460",
+      "NCT06639282"
+    ]
+  },
+  "上海腾瑞制药股份有限公司/ 广州玻思韬控释药业有限公司": {
+    "sponsor_en": "Shanghai Tengrui Pharmaceutical Co., Ltd. / Guangzhou Bostar Controlled Release Pharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Tengrui  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海张江生物技术有限公司": {
+    "sponsor_en": "Shanghai Zhangjiang Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Zhangjiang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏康润生物科技有限公司": {
+    "sponsor_en": "Jiangsu Kangrun Biotechnology Co., Ltd.",
+    "query_term": "Jiangsu Kangrun  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海嘉葆药银医药科技有限公司": {
+    "sponsor_en": "Shanghai Jiabao Yaoyin Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Jiabao Yaoyin   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
