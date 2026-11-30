@@ -15674,5 +15674,47 @@
     "query_term": "Shanghai Ruizhou  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海优卡迪生物医药科技有限公司": {
+    "sponsor_en": "Shanghai Ucardi Biomedical Technology Co., Ltd.",
+    "query_term": "Shanghai Ucardi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "安徽柯顿生物科技有限公司": {
+    "sponsor_en": "Anhui Keton Biotechnology Co., Ltd.",
+    "query_term": "Anhui Keton  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州澳宗生物科技有限公司": {
+    "sponsor_en": "Suzhou Aozong Biotechnology Co., Ltd.",
+    "query_term": "Suzhou Aozong  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "湖北佑尔盛药业有限公司": {
+    "sponsor_en": "Hubei Youersheng Pharmaceutical Co., Ltd.",
+    "query_term": "Hubei Youersheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "甫康（上海）健康科技有限责任公司": {
+    "sponsor_en": "Fukang (Shanghai) Health Technology Co., Ltd.",
+    "query_term": "Fukang (Shanghai) Health  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "深圳康泰生物制品股份有限公司；北京民海生物科技有限公司/ 深圳康泰生物制品股份有限公司": {
+    "sponsor_en": "Shenzhen Kangtai Biological Products Co.,Ltd.; Beijing Minhai Biotechnology Corporation / Shenzhen Kangtai Biological Products Co.,Ltd.",
+    "query_term": "Shenzhen Kangtai Biological Products .; Beijing Minhai  Corporation",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "康朴生物医药技术（合肥）有限公司": {
+    "sponsor_en": "Compo Biomedical Technology (Hefei) Co., Ltd.",
+    "query_term": "Compo   (Hefei) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
