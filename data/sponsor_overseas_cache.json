@@ -15888,5 +15888,29 @@
     "query_term": "Kunshan Xinyunda  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "厦门万泰沧海生物技术有限公司/ 厦门大学/ 北京万泰生物药业股份有限公司": {
+    "sponsor_en": "Xiamen Wantai Canghai Biotechnology Co., Ltd. / Xiamen University / Beijing Wantai Biological Pharmacy Enterprise Co., Ltd.",
+    "query_term": "Xiamen Wantai Canghai  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "四川海思科制药有限公司/ 西藏海思科药业集团股份有限公司/ 辽宁海思科制药有限公司": {
+    "sponsor_en": "Sichuan Hisun Pharmaceutical Co., Ltd. / Tibet Hisky Pharmaceutical Group Co., Ltd. / Liaoning Hisun Pharmaceutical Co., Ltd.",
+    "query_term": "Sichuan Hisun  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bellus Health Cough Inc./ 乔治（北京）临床医学研究有限公司/ Patheon Inc./ PCI Pharma Services Canada Inc.": {
+    "sponsor_en": "Bellus Health Cough Inc. / George (Beijing) Clinical Medical Research Co., Ltd. / Patheon Inc. / PCI Pharma Services Canada Inc.",
+    "query_term": "Bellus Health Cough Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "吉利德（上海）医药科技有限公司/ 无锡药明生物技术股份有限公司": {
+    "sponsor_en": "Gilead (Shanghai) Pharmaceutical Technology Co., Ltd. / Wuxi Apptec Biological Co., Ltd.",
+    "query_term": "Gilead (Shanghai)   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
