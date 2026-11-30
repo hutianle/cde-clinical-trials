@@ -15834,5 +15834,59 @@
     "query_term": "Shanghai Jiabao Yaoyin   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "成都马甲子生物科技有限公司/ 四川梓橦宫药业股份有限公司": {
+    "sponsor_en": "Chengdu Majiazi Biotechnology Co., Ltd. / Sichuan Zitonggong Pharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Majiazi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "大熊制药株式会社/ 北京大熊伟业医药科技有限公司": {
+    "sponsor_en": "Taisho Pharmaceutical Co., Ltd. / Beijing Daxiongweiye Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Taisho  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州奥博医药科技有限公司/ 广东莱恩医药研究院有限公司": {
+    "sponsor_en": "Guangzhou Aobo Pharmaceutical Technology Co., Ltd. / Guangdong Laine Pharmaceutical Research Institute Co., Ltd.",
+    "query_term": "Guangzhou Aobo   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州百暨基因科技有限公司": {
+    "sponsor_en": "Guangzhou Bio-gene Technology Co., Ltd.",
+    "query_term": "Guangzhou Bio-gene  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海和黄药业有限公司/ 上海中医药大学附属龙华医院": {
+    "sponsor_en": "Shanghai Hutchison Pharmaceuticals Co., Ltd. / Longhua Hospital Affiliated to Shanghai University of Traditional Chinese Medicine",
+    "query_term": "Shanghai Hutchison  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "山东宏济堂制药集团股份有限公司": {
+    "sponsor_en": "Shandong Hongjitang Pharmaceutical Group Co., Ltd.",
+    "query_term": "Shandong Hongjitang   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司/ Sanofi-Aventis Recherche et Developpement": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Développement / Sanofi (China) Investment Co., Ltd. / Sanofi-Aventis Recherche et Developpement",
+    "query_term": "Sanofi-Aventis Recherche & Développement",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "厦门力卓药业有限公司": {
+    "sponsor_en": "Xiamen Lizhuo Pharmaceutical Co., Ltd.",
+    "query_term": "Xiamen Lizhuo  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "昆山新蕴达生物科技有限公司": {
+    "sponsor_en": "Kunshan Xinyunda Biotechnology Co., Ltd.",
+    "query_term": "Kunshan Xinyunda  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
