@@ -15650,5 +15650,29 @@
     "query_term": "Cytokinetics, Incorporated",
     "has_us_site": false,
     "us_trials": []
+  },
+  "北京唯源立康生物科技股份有限公司": {
+    "sponsor_en": "Beijing Weiyuan Likang Biotechnology Co., Ltd.",
+    "query_term": "Beijing Weiyuan Likang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏荃信生物医药有限公司/ 江苏荃信生物医药股份有限公司": {
+    "sponsor_en": "Jiangsu Quanxin Biopharmaceutical Co., Ltd. / Jiangsu Quanxin Biopharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Quanxin  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江苏可安药业有限公司": {
+    "sponsor_en": "Zhejiang Sukean Pharmaceutical Co., Ltd.",
+    "query_term": "Zhejiang Sukean  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海瑞宙生物科技有限公司/ 长春瑞宙生物制药有限公司": {
+    "sponsor_en": "Shanghai Ruizhou Biotechnology Co., Ltd. / Changchun Ruizhou Biopharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Ruizhou  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
