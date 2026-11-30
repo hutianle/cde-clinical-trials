@@ -16017,5 +16017,70 @@
     "query_term": "Shanghai Livzon  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Dimerix Bioscience Pty Ltd/ 艾昆纬医药科技（上海）有限公司/ Patheon Pharmaceuticals Inc.": {
+    "sponsor_en": "Dimerix Bioscience Pty Ltd / IQVIA Pharmaceutical Technology (Shanghai) Co., Ltd. / Patheon Pharmaceuticals Inc.",
+    "query_term": "Dimerix Bioscience Pty Ltd",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05183646"
+    ]
+  },
+  "Chiesi Farmaceutici S.p.A./ 爱恩康临床医学研究（北京）有限公司": {
+    "sponsor_en": "Chiesi Farmaceutici S.p.A. / ICON Clinical Research (Beijing) Co., Ltd.",
+    "query_term": "Chiesi Farmaceutici S.p.A.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03566017",
+      "NCT01678898",
+      "NCT01938547",
+      "NCT06679270",
+      "NCT02772081"
+    ]
+  },
+  "珠海宇繁生物科技有限责任公司": {
+    "sponsor_en": "Zhuhai Yufan Biotechnology Co., Ltd.",
+    "query_term": "Zhuhai Yufan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "宁波美诺华天康药业有限公司": {
+    "sponsor_en": "Ningbo Menovo Tiankang Pharmaceutical Co., Ltd.",
+    "query_term": "Novartis",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05368818",
+      "NCT01487460",
+      "NCT06639282"
+    ]
+  },
+  "——/ 艾尔建信息咨询（上海）有限公司": {
+    "has_us_site": false,
+    "us_trials": [],
+    "query_term": "——"
+  },
+  "广州帝奇医药技术有限公司": {
+    "sponsor_en": "Guangzhou Diqi Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Guangzhou Diqi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江天元生物药业有限公司/ 兰州百灵生物技术有限公司/ 西北民族大学": {
+    "sponsor_en": "Zhejiang Tianyuan Biopharmaceutical Co., Ltd. / Lanzhou Bailin Biotechnology Co., Ltd. / Northwest University for Nationalities",
+    "query_term": "Zhejiang Tianyuan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Janssen Research & Development, LLC/ 强生（中国）投资有限公司/ Janssen Research & Development, A Division of Janssen Pharmaceutica NV; Janssen-Cilag SpA, Via C. Janssen; Janssen Pharmaceutica NV/ Catalent Germany Schorndorf GmbH; Catalent Pharma Solutions LLC; Fisher Clinical Services Inc.; Fisher Clinical Services GmbH": {
+    "sponsor_en": "Janssen Research & Development, LLC / Johnson & Johnson (China) Investment Co., Ltd. / Janssen Research & Development, A Division of Janssen Pharmaceutica NV; Janssen-Cilag SpA, Via C. Janssen; Janssen Pharmaceutica NV / Catalent Germany Schorndorf GmbH; Catalent Pharma Solutions LLC; Fisher Clinical Services Inc.; Fisher Clinical Services GmbH",
+    "query_term": "Janssen Research & Development, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01957410",
+      "NCT03251482",
+      "NCT04332523",
+      "NCT01684423",
+      "NCT06194578"
+    ]
   }
 }
