@@ -15473,5 +15473,57 @@
     "query_term": "Zhejiang Ruijiamei  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Janssen Research & Development， LLC/ 强生（中国）投资有限公司/ Patheon Manufacturing Services LLC/ Janssen Research & Development, A division of Janssen Pharmaceutica NV； Fisher Clinical Services, Inc.； Fisher Clinical Services GmbH； Fisher Clinical Services UK Limited； Fisher Bioservices； Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;/ Janssen Research & Development, LLC/ Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.； Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;/ Janssen Research & Development, A division of Janssen Pharmaceutica NV；Fisher Clinical Services, Inc.； Fisher Clinical Services GmbH； Fisher Clinical Services UK Limited； Fisher Bioservices； Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;": {
+    "sponsor_en": "Janssen Research & Development, LLC / Johnson & Johnson (China) Investment Co., Ltd. / Patheon Manufacturing Services LLC / Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC; / Janssen Research & Development, LLC / Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC; / Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;",
+    "query_term": "Janssen Research & Development, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04252287",
+      "NCT02889367",
+      "NCT03586843",
+      "NCT03333317",
+      "NCT02065791"
+    ]
+  },
+  "上海上药交联医药科技有限公司": {
+    "sponsor_en": "Shanghai Pharma Crosslink Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Pharma Crosslink   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Pfizer Inc./ 辉瑞投资有限公司/ Pfizer Inc.；Pfizer Limited": {
+    "sponsor_en": "Pfizer Inc. / Pfizer Inc. / Pfizer Inc.; Pfizer Limited",
+    "query_term": "Pfizer Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "甫康（上海）健康科技有限责任公司/ 药源生物科技（启东）有限公司": {
+    "sponsor_en": "Fukang (Shanghai) Health Technology Co., Ltd. / Yaoyuan Biotechnology (Qidong) Co., Ltd.",
+    "query_term": "Fukang (Shanghai) Health  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江博锐生物制药有限公司/ 海正生物制药有限公司/ 成都恩沐生物科技有限公司": {
+    "sponsor_en": "Zhejiang Borui Biopharmaceuticals Co., Ltd. / Hisun Biopharmaceutical Co., Ltd. / Chengdu Enmu Biotechnology Co., Ltd.",
+    "query_term": "Hisun",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02087917",
+      "NCT01733082",
+      "NCT03625401"
+    ]
+  },
+  "海思科医药集团股份有限公司/ 四川海思科制药有限公司": {
+    "sponsor_en": "Haisco Pharmaceutical Group Co., Ltd. / Sichuan Hisun Pharmaceutical Co., Ltd.",
+    "query_term": "Haisco   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中国科学院上海药物研究所/ 江苏康缘药业股份有限公司": {
+    "sponsor_en": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences / Jiangsu Kanion Pharmaceutical Co Ltd",
+    "query_term": "Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
