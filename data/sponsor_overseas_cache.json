@@ -16187,5 +16187,35 @@
       "NCT06203210",
       "NCT00988364"
     ]
+  },
+  "北京艺妙神州医药科技有限公司": {
+    "sponsor_en": "Beijing YiMiaoShenZhou Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Beijing YiMiaoShenZhou   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京柯菲平盛辉制药有限公司/ 江苏柯菲平医药股份有限公司": {
+    "sponsor_en": "Nanjing Keffi Ping ShengHui Pharmaceutical Co., Ltd. / Jiangsu Kefeiping Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Keffi Ping ShengHui  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京广为医药科技有限公司": {
+    "sponsor_en": "Beijing GuangWei Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Beijing GuangWei   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "天士力制药集团股份有限公司/ 天津中医药大学": {
+    "sponsor_en": "Tasly Pharmaceutical Group Co., Ltd. / Tianjin Zhong Pharmaceuticals University",
+    "query_term": "Tasly   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏宣泰药业有限公司/ 再鼎医药（上海）有限公司": {
+    "sponsor_en": "Jiangsu Xuantai Pharmaceutical Co., Ltd. / Zai Lab (Shanghai) Co., Ltd.",
+    "query_term": "Jiangsu Xuantai  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
