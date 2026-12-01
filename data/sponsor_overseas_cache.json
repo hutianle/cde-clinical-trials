@@ -16704,5 +16704,29 @@
     "query_term": "Tonglu  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "江苏艾立康医药科技有限公司": {
+    "sponsor_en": "Jiangsu Ailikang Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Jiangsu Ailikang   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "烟台益诺依生物医药科技有限公司": {
+    "sponsor_en": "Yantai Yinuoyi Biopharmaceutical Technology Co., Ltd.",
+    "query_term": "Yantai Yinuoyi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海青赛生物科技有限公司/ 北京赛尔富森生物科技有限公司": {
+    "sponsor_en": "Shanghai Qingsai Biotechnology Co., Ltd. / Beijing Serfosen Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Qingsai  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "合肥医工医药股份有限公司": {
+    "sponsor_en": "Hefei Medical Engineering Pharmaceutical Co., Ltd.",
+    "query_term": "Hefei Medical Engineering  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
