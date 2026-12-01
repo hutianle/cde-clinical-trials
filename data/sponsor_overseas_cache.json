@@ -16315,5 +16315,46 @@
       "NCT00906035",
       "NCT00621855"
     ]
+  },
+  "成都纽瑞特医疗科技股份有限公司/ 重庆华邦制药有限公司": {
+    "sponsor_en": "Chengdu NewRate Medical Technology Co., Ltd. / Chongqing Huapont Pharm Co., Ltd.",
+    "query_term": "Chengdu NewRate Medical  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "丹麦诺和诺德/ 诺和诺德（中国）制药有限公司/ 丹麦诺和诺德公司": {
+    "sponsor_en": "Novo Nordisk, Denmark / Novo Nordisk (China) Pharmaceuticals Co., Ltd. / Novo Nordisk A/S, Denmark",
+    "query_term": "Novo Nordisk, Denmark",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海赛伦生物技术股份有限公司": {
+    "sponsor_en": "Shanghai Sunrain Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Sunrain  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "丽珠集团丽珠制药厂": {
+    "sponsor_en": "Lizhu Group Lizhu Pharmaceutical Factory",
+    "query_term": "Lizhu  Lizhu  Factory",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Dr. Reddy's Laboratories Limited/ 瑞迪博士（北京）药业有限公司": {
+    "sponsor_en": "Dr. Reddy's Laboratories Limited / Dr. Reddy's (Beijing) Pharmaceutical Co., Ltd.",
+    "query_term": "Dr. Reddy's Laboratories",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01314352",
+      "NCT02583425",
+      "NCT03292640",
+      "NCT03421197"
+    ]
+  },
+  "福州拓新天成生物科技有限公司": {
+    "sponsor_en": "Fuzhou Tuoxintiancheng Biotechnology Co., Ltd.",
+    "query_term": "Fuzhou Tuoxintiancheng  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
