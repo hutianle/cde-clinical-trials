@@ -16241,5 +16241,41 @@
     "query_term": "Hangzhou Hezheng  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "H. Lundbeck A/S/ 灵北（北京）医药信息咨询有限公司/ Patheon Manufacturing Services LLC": {
+    "sponsor_en": "H. Lundbeck A / S / Lingbei (Beijing) Pharmaceutical Information Consulting Co., Ltd. / Patheon Manufacturing Services LLC",
+    "query_term": "H. Lundbeck A",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03292848",
+      "NCT01862640",
+      "NCT05104476",
+      "NCT05943327",
+      "NCT02726919"
+    ]
+  },
+  "兆科药业（合肥）有限公司": {
+    "sponsor_en": "Zhaoke Pharmaceutical (Hefei) Co., Ltd.",
+    "query_term": "Zhaoke  (Hefei) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司/ Genzyme Ireland Ltd.": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Développement / Sanofi (China) Investment Co., Ltd. / Genzyme Ireland Ltd.",
+    "query_term": "Sanofi-Aventis Recherche & Développement",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "LG CHEM, LTD./ 精鼎医药研究开发（上海）有限公司/ Patheon Pharmaceuticals Inc.": {
+    "sponsor_en": "LG CHEM, LTD. / Jingding Pharmaceutical Research and Development (Shanghai) Co., Ltd. / Patheon Pharmaceuticals Inc.",
+    "query_term": "LG CHEM, LTD.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都奥邦药业有限公司": {
+    "sponsor_en": "Chengdu Aobang Pharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Aobang  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
