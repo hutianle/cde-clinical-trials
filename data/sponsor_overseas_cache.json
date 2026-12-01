@@ -16656,5 +16656,23 @@
     "query_term": "Innovent Biologics (HK)",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海药明巨诺生物科技有限公司": {
+    "sponsor_en": "Shanghai JW Therapeutics Co., Ltd.",
+    "query_term": "Shanghai JW Therapeutics .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海新石生物医药有限公司": {
+    "sponsor_en": "Shanghai Newstone Biomedicine Co., Ltd.",
+    "query_term": "Shanghai Newstone Biomedicine .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广东众生药业股份有限公司": {
+    "sponsor_en": "GuangDongZhongSheng Pharmaceutical Co., Ltd.",
+    "query_term": "Zhongsheng",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
