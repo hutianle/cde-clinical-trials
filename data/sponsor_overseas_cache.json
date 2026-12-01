@@ -16674,5 +16674,35 @@
     "query_term": "Zhongsheng",
     "has_us_site": false,
     "us_trials": []
+  },
+  "康立泰生物医药（青岛）有限公司": {
+    "sponsor_en": "Concord Medical Biotechnology (Qingdao) Co., Ltd.",
+    "query_term": "Concord Medical  (Qingdao) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中国医学科学院药物研究所/ 山东京卫制药有限公司": {
+    "sponsor_en": "Institute of Materia Medica, Chinese Academy of Medical Sciences / Shandong Jingwei Pharmaceutical Co., Ltd.",
+    "query_term": "Institute of Materia Medica, Chinese Academy of Medical Sciences",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都景泽生物制药有限公司/ 成都景润泽基因科技有限公司": {
+    "sponsor_en": "Chengdu Jingze Biopharmaceutical Co., Ltd. / Chengdu Jingrunze Gene Technology Co., Ltd.",
+    "query_term": "Chengdu Jingze  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "明日阳光药业公司/ 正大天晴药业集团股份有限公司": {
+    "sponsor_en": "Morning Sun Pharmaceutical Company / Zhengda Tianqing Pharmaceutical Group Co., Ltd.",
+    "query_term": "Morning Sun  Company",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "同路生物制药有限公司": {
+    "sponsor_en": "Tonglu Biopharmaceutical Co., Ltd.",
+    "query_term": "Tonglu  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
