@@ -16428,5 +16428,23 @@
     "query_term": "Abbisko Therapeutics (Shanghai) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "烟台荣昌生物工程有限公司": {
+    "sponsor_en": "Yantai Rongchang Bio-Engineering Co., Ltd.",
+    "query_term": "Yantai Rongchang Bio-Engineering .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "山东华铂凯盛生物科技有限公司/ 安徽泰恩康制药有限公司": {
+    "sponsor_en": "Shandong Huabo Kaisheng Biotechnology Co., Ltd. / Anhui Taikang Pharmaceutical Co., Ltd.",
+    "query_term": "Shandong Huabo Kaisheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都金瑞基业生物科技有限公司": {
+    "sponsor_en": "Chengdu Jinruijiye Biotechnology Co., Ltd.",
+    "query_term": "Chengdu Jinruijiye  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
