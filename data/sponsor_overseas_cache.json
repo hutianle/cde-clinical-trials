@@ -16524,5 +16524,41 @@
     "query_term": "Dizhi (Jiangsu)  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "杭州禹泓医药科技有限公司": {
+    "sponsor_en": "Hangzhou Yuhong Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Hangzhou Yuhong   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都苑东生物制药股份有限公司/ 四川阳光润禾药业有限公司": {
+    "sponsor_en": "Chengdu Yuandong Biopharmaceutical Co., Ltd. / Sichuan Sunshine Runhe Pharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Yuandong  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "华道（上海）生物医药有限公司": {
+    "sponsor_en": "Huadao (Shanghai) Biopharmaceutical Co., Ltd.",
+    "query_term": "Huadao (Shanghai)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京绿叶制药有限公司": {
+    "sponsor_en": "Nanjing Greenleaf Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Greenleaf  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京诺惟生物科技有限公司": {
+    "sponsor_en": "Nanjing Nuowei Biotechnology Co., Ltd.",
+    "query_term": "Nanjing Nuowei  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "石家庄科仁医药科技有限公司": {
+    "sponsor_en": "Shijiazhuang Kerun Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shijiazhuang Kerun   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
