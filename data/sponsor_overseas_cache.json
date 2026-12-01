@@ -16082,5 +16082,47 @@
       "NCT01684423",
       "NCT06194578"
     ]
+  },
+  "武汉友芝友生物制药有限公司": {
+    "sponsor_en": "Wuhan Youke Biological Pharmaceutical Co., Ltd.",
+    "query_term": "Wuhan Youke Biological  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京中瑞药业有限公司": {
+    "sponsor_en": "Nanjing Zhongrui Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Zhongrui  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "宁波紫园药业有限责任公司": {
+    "sponsor_en": "Ningbo Ziyuan Pharmaceutical Co., Ltd.",
+    "query_term": "Ningbo Ziyuan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都百裕制药股份有限公司/ 四川宏明博思药业有限公司": {
+    "sponsor_en": "Chengdu Baiyu Pharmaceutical Co., Ltd. / Sichuan Hongming Boshi Pharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Baiyu  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Taiho Oncology Inc./ 再鼎医药（上海）有限公司/ Patheon Pharmaceuticals Inc.": {
+    "sponsor_en": "Taiho Oncology Inc. / Zai Lab (Shanghai) Co., Ltd. / Patheon Pharmaceuticals Inc.",
+    "query_term": "Taiho Oncology Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都赛璟生物医药科技有限公司": {
+    "sponsor_en": "Chengdu Saijing Biomedical Technology Co., Ltd.",
+    "query_term": "Chengdu Saijing   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州费米子科技有限责任公司": {
+    "sponsor_en": "Guangzhou Fermion Technology Co., Ltd.",
+    "query_term": "Guangzhou Fermion  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
