@@ -16380,5 +16380,35 @@
     "query_term": "GeLi Biotech ( Hangzhou ) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "苏州欧康维视生物科技有限公司/ 杭州民生药业股份有限公司": {
+    "sponsor_en": "Suzhou পূর্ববাংলার Vision Biotechnology Co., Ltd. / Hangzhou Minsheng Pharmaceutical Co., Ltd.",
+    "query_term": "Suzhou পূর্ববাংলার Vision  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bristol-Myers Squibb Pharma EEIG/ 百时美施贵宝（中国）投资有限公司/ Celgene International Sarl": {
+    "sponsor_en": "Bristol-Myers Squibb Pharma EEIG / Bristol Myers Squibb (China) Investment Co., Ltd. / Celgene International Sarl",
+    "query_term": "Bristol-Myers Squibb Pharma EEIG",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "康源博创生物科技（北京）有限公司/ 北京天广实生物技术股份有限公司": {
+    "sponsor_en": "Kangyuan Bochuang Biotechnology (Beijing) Co., Ltd. / Beijing Tianguangshi Biotechnology Co., Ltd.",
+    "query_term": "Kangyuan Bochuang  (Beijing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "呈诺再生医学科技（北京）有限公司": {
+    "sponsor_en": "Chengnuo Regenerative Medicine Technology (Beijing) Co., Ltd.",
+    "query_term": "Chengnuo Regenerative Medicine  (Beijing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "湖南思为康医药有限公司": {
+    "sponsor_en": "Hunan Siweikang Pharmaceutical Co., Ltd.",
+    "query_term": "Hunan Siweikang  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
