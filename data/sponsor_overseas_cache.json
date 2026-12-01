@@ -16608,5 +16608,53 @@
     "query_term": "Chengdu Yuandong  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "参天制药（中国）有限公司": {
+    "sponsor_en": "Santen Pharmaceuticals (China) Co., Ltd.",
+    "query_term": "Santen  (China) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京永泰瑞科生物科技有限公司": {
+    "sponsor_en": "Beijing Yongtai Ruike Biotechnology Co., Ltd.",
+    "query_term": "Beijing Yongtai Ruike  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "奥信阳光（北京）药业科技有限公司": {
+    "sponsor_en": "Aoxin Sunshine (Beijing) Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Aoxin Sunshine (Beijing)   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都欧林生物科技股份有限公司": {
+    "sponsor_en": "Chengdu Olin Biotechnology Co., Ltd.",
+    "query_term": "Chengdu Olin  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州喜鹊医药有限公司": {
+    "sponsor_en": "Guangzhou Xique Pharmaceutical Co., Ltd.",
+    "query_term": "Guangzhou Xique  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "新疆维吾尔自治区药物研究所": {
+    "sponsor_en": "Xinjiang Uygur Autonomous Region Institute of Pharmaceutical Sciences",
+    "query_term": "Xinjiang Uygur Autonomous Region Institute of  Sciences",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州泽璟生物制药有限公司/ 上海泽璟医药技术有限公司": {
+    "sponsor_en": "Suzhou Zelgen Biopharmaceuticals Co., Ltd. / Shanghai Zhaoke Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Suzhou Zelgen Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Innovent Biologics（HK）Limited/ Patheon Italia S.P.A./ 信达生物制药（苏州）有限公司": {
+    "sponsor_en": "Innovent Biologics (HK) Limited / Patheon Italia S.P.A. / Innovent Biologics (Suzhou) Co., Ltd.",
+    "query_term": "Innovent Biologics (HK)",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
