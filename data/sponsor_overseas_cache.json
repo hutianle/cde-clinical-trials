@@ -16124,5 +16124,44 @@
     "query_term": "Guangzhou Fermion  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "浙江萃泽生物医药有限公司": {
+    "sponsor_en": "Zhejiang Cuize Biopharmaceutical Co., Ltd.",
+    "query_term": "Zhejiang Cuize  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "康霖生物科技（杭州）有限公司": {
+    "sponsor_en": "Kanglin Biotechnology (Hangzhou) Co., Ltd.",
+    "query_term": "Kanglin  (Hangzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "海正生物制药有限公司/ 浙江博锐生物制药有限公司": {
+    "sponsor_en": "Hisun Biopharmaceutical Co., Ltd. / Zhejiang Borui Biopharmaceuticals Co., Ltd.",
+    "query_term": "Hisun",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03625401",
+      "NCT02087917",
+      "NCT01733082"
+    ]
+  },
+  "Laekna Limited/ 来凯医药科技（上海）有限公司/ Halo Pharmaceutical, Inc. d/b/a Cambrex, Whippany": {
+    "sponsor_en": "Laekna Limited / Laike Medical Technology (Shanghai) Co., Ltd. / Halo Pharmaceutical, Inc. d / b / a Cambrex, Whippany",
+    "query_term": "Laekna",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04060394",
+      "NCT06908707",
+      "NCT04851613",
+      "NCT04374630"
+    ]
+  },
+  "江苏诺和必拓新药研发有限公司/ 山东新华制药股份有限公司": {
+    "sponsor_en": "Jiangsu Novo Biotech New Drug Research and Development Co., Ltd. / Shandong Xinhua Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Novo Biotech New Drug Research and Development .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
