@@ -16356,5 +16356,29 @@
     "query_term": "Fuzhou Tuoxintiancheng  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "麗安香港有限公司/ 丽珠集团丽珠医药研究所/ 罗曼治疗系统股份公司": {
+    "sponsor_en": "LiAn Hong Kong Co., Ltd. / Livzon Group Livzon Pharmaceutical Research Institute / LuoMan treatment of XiTongGuFen Co.",
+    "query_term": "LiAn Hong Kong .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "高诚生物/ 高诚生物医药（杭州）有限公司/ 皮尔法伯; Gtp Nano": {
+    "sponsor_en": "GaoCheng Bio / GaoCheng Biomedicine ( Hangzhou ) Co., Ltd. / PiErFaBo; Gtp Nano",
+    "query_term": "GaoCheng Bio",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江仙琚制药股份有限公司/ 杭州奥默医药技术有限公司": {
+    "sponsor_en": "Zhejiang Xianju Pharmaceutical Co., Ltd. / Hangzhou AoMo Pharmaceuticals JiShu Co., Ltd.",
+    "query_term": "Zhejiang Xianju  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "歌礼生物科技（杭州）有限公司": {
+    "sponsor_en": "GeLi Biotech ( Hangzhou ) Co., Ltd.",
+    "query_term": "GeLi Biotech ( Hangzhou ) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
