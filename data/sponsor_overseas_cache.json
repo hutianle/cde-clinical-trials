@@ -17195,5 +17195,52 @@
     "query_term": "Aerovate Therapeutics, Inc.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "无锡瓴方生物医药科技有限公司": {
+    "sponsor_en": "Wuxi Lingfang Biomedical Technology Co., Ltd.",
+    "query_term": "Wuxi Lingfang   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "杭州剂泰医药科技有限责任公司": {
+    "sponsor_en": "Hangzhou Jitai Pharmaceutical Technology Co., Ltd.",
+    "query_term": "METiS",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04079998",
+      "NCT07021937",
+      "NCT03729726",
+      "NCT06921421"
+    ]
+  },
+  "Cytokinetics, Incorporated/ 箕星药业科技（上海）有限公司/ Patheon Inc./ Patheon, Inc.": {
+    "sponsor_en": "Cytokinetics, Incorporated / Jixing Pharmaceutical Technology (Shanghai) Co., Ltd. / Patheon Inc. / Patheon, Inc.",
+    "query_term": "Cytokinetics, Incorporated",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Teva Branded Pharmaceutical Products R&D, Inc./ Anesta LLC/ 泰卫医药信息咨询（上海）有限公司": {
+    "sponsor_en": "Teva Branded Pharmaceutical Products R&D, Inc. / Anesta LLC / Taiwei Pharmaceutical Information Consulting (Shanghai) Co., Ltd.",
+    "query_term": "Teva Branded  Products R&D, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "维亚臻生物技术（上海）有限公司": {
+    "sponsor_en": "Viatris Biotechnology (Shanghai) Co., Ltd.",
+    "query_term": "Viatris  (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海百迈博制药有限公司/ 上海迈泰亚博生物技术有限公司": {
+    "sponsor_en": "Shanghai BioVaC Pharmaceutical Co., Ltd. / Shanghai Maiteyabo Biotechnology Co., Ltd.",
+    "query_term": "Shanghai BioVaC  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南宁多灵生物科技有限公司": {
+    "sponsor_en": "Nanning Duoling Biotechnology Co., Ltd.",
+    "query_term": "Nanning Duoling  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
