@@ -16776,5 +16776,41 @@
     "query_term": "Zhaoke (Hong Kong) Ophthalmology  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Pfizer Inc/ 辉瑞投资有限公司/ Pharmacia & Upjohn Company LLC": {
+    "sponsor_en": "Pfizer Inc / Pfizer Inc. / Pharmacia & Upjohn Company LLC",
+    "query_term": "Pfizer Inc",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Janssen Research & Development, LLC/ 强生（中国）投资有限公司/ Janssen Pharmaceutica NV/ Catalent Pharma Solutions LLC.; Fisher Clinical Services Inc.; Fisher Clinical Services GmbH": {
+    "sponsor_en": "Janssen Research & Development, LLC / Johnson & Johnson (China) Investment Co., Ltd. / Janssen Pharmaceutica NV / Catalent Pharma Solutions LLC.; Fisher Clinical Services Inc.; Fisher Clinical Services GmbH",
+    "query_term": "Janssen Research & Development, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02833831",
+      "NCT03239561",
+      "NCT01959282",
+      "NCT03017781",
+      "NCT02846506"
+    ]
+  },
+  "贵州伊诺其尼科技有限公司": {
+    "sponsor_en": "Guizhou Innoquini Technology Co., Ltd.",
+    "query_term": "Guizhou Innoquini  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京维立志博生物科技有限公司": {
+    "sponsor_en": "Nanjing WeiLiZhiBo Biotechnology Co., Ltd.",
+    "query_term": "Nanjing WeiLiZhiBo  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海蓝纳成生物技术有限公司": {
+    "sponsor_en": "Shanghai Lanacare Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Lanacare  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
