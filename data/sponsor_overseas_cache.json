@@ -16740,5 +16740,11 @@
     "query_term": "Shanghai Junshi Biosciences .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Amgen Inc./ 再鼎医药（上海）有限公司/ Patheon Manufacturing Services LLC": {
+    "sponsor_en": "Amgen Inc. / Zai Lab (Shanghai) Co., Ltd. / Patheon Manufacturing Services LLC",
+    "query_term": "Amgen Inc.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
