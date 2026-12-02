@@ -16860,5 +16860,35 @@
     "query_term": "West China Hospital, Sichuan University",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Amgen Inc./ Amgen Technology (Ireland) Unlimited Company/ Amgen Manufacturing Limited(AML)/ 百济神州（北京）生物科技有限公司": {
+    "sponsor_en": "Amgen Inc. / Amgen Technology (Ireland) Unlimited Company / Amgen Manufacturing Limited(AML) / BeiGene (Beijing) Biotechnology Co., Ltd.",
+    "query_term": "BeiGene",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04382586",
+      "NCT02407990",
+      "NCT04614909",
+      "NCT05604560",
+      "NCT03336333"
+    ]
+  },
+  "浙江迈同生物医药有限公司": {
+    "sponsor_en": "Zhejiang Maitong Biopharmaceuticals Co., Ltd.",
+    "query_term": "Zhejiang Maitong Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江西百神昌诺药业有限公司": {
+    "sponsor_en": "Jiangxi Baishin Changnuo Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangxi Baishin Changnuo  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广州华津医药科技有限公司": {
+    "sponsor_en": "Guangzhou Sinogen Pharmaceutical Co., Ltd.",
+    "query_term": "Guangzhou Sinogen  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
