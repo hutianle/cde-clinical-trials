@@ -17130,5 +17130,40 @@
     "query_term": "Sichuan Sisi Kangrui  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "北京鑫康合生物医药科技有限公司": {
+    "sponsor_en": "Beijing Xinkanghe Biomedical Technology Co., Ltd.",
+    "query_term": "Beijing Xinkanghe   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海复宏汉霖生物制药有限公司/ 上海复宏汉霖生物技术股份有限公司": {
+    "sponsor_en": "Shanghai Henlius Biotech, Inc. / Shanghai Henlius Biotech, Inc.",
+    "query_term": "Shanghai Henlius Biotech, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Pfizer Inc./ 辉瑞投资有限公司/ Patheon UK Limited": {
+    "sponsor_en": "Pfizer Inc. / Pfizer Inc. / Patheon UK Limited",
+    "query_term": "Pfizer Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "NA/ 上海复星医药产业发展有限公司": {
+    "has_us_site": false,
+    "us_trials": [],
+    "query_term": "NA"
+  },
+  "大连雅立峰生物制药有限公司": {
+    "sponsor_en": "Dalian Yalifeng Biopharmaceutical Co., Ltd.",
+    "query_term": "Dalian Yalifeng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bristol-Myers Squibb Company/ 再鼎医药（上海）有限公司/ Patheon Inc.": {
+    "sponsor_en": "Bristol-Myers Squibb Company / Zai Lab (Shanghai) Co., Ltd. / Patheon Inc.",
+    "query_term": "Bristol-Myers Squibb Company",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
