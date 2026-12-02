@@ -17338,5 +17338,64 @@
     "query_term": "AstraZeneca AB",
     "has_us_site": false,
     "us_trials": []
+  },
+  "——/ 远大医药（中国）有限公司": {
+    "has_us_site": false,
+    "us_trials": [],
+    "query_term": "——"
+  },
+  "腾盛博药医药技术（北京）有限公司/ 无锡药明生物技术股份有限公司": {
+    "sponsor_en": "Terns Pharmaceuticals (Beijing) Co., Ltd. / Wuxi Apptec Biological Co., Ltd.",
+    "query_term": "Terns  (Beijing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州沙砾生物科技有限公司/ 北京沙砾生物医药股份有限公司": {
+    "sponsor_en": "Suzhou Shali Biotechnology Co., Ltd. / Beijing Shali Biomedical Co., Ltd.",
+    "query_term": "Suzhou Shali  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州鑫康合生物医药科技有限公司": {
+    "sponsor_en": "Suzhou Xinkanghe Biomedical Technology Co., Ltd.",
+    "query_term": "Suzhou Xinkanghe   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "祐和医药科技（北京）有限公司": {
+    "sponsor_en": "Youhe Pharmaceutical Technology (Beijing) Co., Ltd.",
+    "query_term": "Youhe   (Beijing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Albireo AB/ 赛纽仕医药信息咨询（北京）有限公司/ Patheon France": {
+    "sponsor_en": "Albireo AB / Syneos Health Information Consulting (Beijing) Co., Ltd. / Patheon France",
+    "query_term": "Albireo AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "大冢制药株式会社/ 大冢制药研发（北京）有限公司/ BSP Pharmaceuticals S.p.A.": {
+    "sponsor_en": "Otsuka Pharmaceutical Co., Ltd. / Otsuka Pharmaceutical R&D (Beijing) Co., Ltd. / BSP Pharmaceuticals S.p.A.",
+    "query_term": "Otsuka  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Teva Branded Pharmaceutical Products R&D, Inc./ 梯瓦医药信息咨询（上海）有限公司/ PLIVA CROATIA Ltd.": {
+    "sponsor_en": "Teva Branded Pharmaceutical Products R&D, Inc. / Teva Pharmaceutical Information Consulting (Shanghai) Co., Ltd. / PLIVA CROATIA Ltd.",
+    "query_term": "Teva Branded  Products R&D, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bayer HealthCare Pharmaceuticals Inc./ 拜耳医药保健有限公司/ Orion Corporation, Orion Pharma, Espoo/ Fisher Clinical Services GmbH": {
+    "sponsor_en": "Bayer HealthCare Pharmaceuticals Inc. / Bayer Healthcare, LLC / Orion Corporation, Orion Pharma, Espoo / Fisher Clinical Services GmbH",
+    "query_term": "Bayer HealthCare  Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "日本新药株式会社/ 杭州泰格医药科技股份有限公司/ 不适用": {
+    "sponsor_en": "Nippon Shinyaku Co., Ltd. / Hangzhou Tigermed Consulting Co., Ltd. / N/A",
+    "query_term": "Nippon Shinyaku .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
