@@ -17040,5 +17040,53 @@
       "NCT00411242",
       "NCT00419770"
     ]
+  },
+  "四川大学华西医院/ 宜昌人福药业有限责任公司": {
+    "sponsor_en": "West China Hospital, Sichuan University / Yichang Humanwell Pharmaceutical Co., Ltd.",
+    "query_term": "Humanwell",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏晟斯生物制药有限公司": {
+    "sponsor_en": "Jiangsu Sensi Biopharmaceuticals Co., Ltd.",
+    "query_term": "Jiangsu Sensi Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "晶核生物医药科技（南京）有限公司/ 晶核生物医药科技（上海）有限公司": {
+    "sponsor_en": "Jinghe Biomedicine Technology (Nanjing) Co., Ltd. / Jinghe Biomedicine Technology (Shanghai) Co., Ltd.",
+    "query_term": "Jinghe Biomedicine  (Nanjing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AbbVie Limited/ 艾尔建信息咨询（上海）有限公司/ Allergan Pharmaceuticals Ireland": {
+    "sponsor_en": "AbbVie Limited / Allergan Information Consulting (Shanghai) Co., Ltd. / Allergan Pharmaceuticals Ireland",
+    "query_term": "AbbVie",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05955261",
+      "NCT01009073",
+      "NCT05041257",
+      "NCT05248880",
+      "NCT04254783"
+    ]
+  },
+  "华润三九医药股份有限公司": {
+    "sponsor_en": "China Resources Sanjiu Medical & Pharmaceutical Co., Ltd.",
+    "query_term": "China Resources Sanjiu Medical &  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "杭州维坦医药科技有限公司": {
+    "sponsor_en": "Hangzhou Weitan Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Hangzhou Weitan   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京天诚医药科技有限公司": {
+    "sponsor_en": "Beijing Tiancheng Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Beijing Tiancheng   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
