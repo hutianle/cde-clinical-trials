@@ -17278,5 +17278,65 @@
     "query_term": "YiLi  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Sutro Biopharma, Inc./ 天士力医药集团股份有限公司/ Piramal Pharma Solutions, Inc.": {
+    "sponsor_en": "Sutro Biopharma, Inc. / Tasly Pharmaceutical Group Co., Ltd. / Piramal Pharma Solutions, Inc.",
+    "query_term": "Sutro Biopharma, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05200364",
+      "NCT07807345",
+      "NCT06555263",
+      "NCT03424603",
+      "NCT06679582"
+    ]
+  },
+  "上海细胞治疗集团药物技术有限公司": {
+    "sponsor_en": "Shanghai Cell Therapy Group Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Cell Therapy    .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中生复诺健生物科技（上海）有限公司": {
+    "sponsor_en": "ZhongSheng Fort '\\\\u0026'\\\\u00A0Teva Biotech (Shanghai) Co., Ltd.",
+    "query_term": "ZhongSheng Fort '\\\\u0026'\\\\u00A0Teva Biotech (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Développement / Sanofi (China) Investment Co., Ltd.",
+    "query_term": "Sanofi-Aventis Recherche & Développement",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "辉粒药业（苏州）有限公司/ 百仕康（杭州）生物医药有限公司": {
+    "sponsor_en": "Huili Pharmaceutical (Suzhou) Co., Ltd. / Baishengkang (Hangzhou) Biopharmaceutical Co., Ltd.",
+    "query_term": "Huili  (Suzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Inventiva S.A./ 正大天晴药业集团股份有限公司/ Delpharm Reims/ Fisher Clinical Services U.K. Limited; Fisher Clinical Services GmbH": {
+    "sponsor_en": "Inventiva S.A. / Zhengda Tianqing Pharmaceutical Group Co., Ltd. / Delpharm Reims / Fisher Clinical Services U.K. Limited; Fisher Clinical Services GmbH",
+    "query_term": "Inventiva S.A.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Gerbera Therapeutics, Inc./ 南京诺瑞特医药科技有限公司/ 安成国际药业股份有限公司中坜二厂": {
+    "sponsor_en": "Gerbera Therapeutics, Inc. / Nanjing Nuorui Pharmaceutical Technology Co., Ltd. / Ancheng International Pharmaceutical Co., Ltd. Zhongli Plant 2",
+    "query_term": "Gerbera Therapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "长沙利星医药科技开发有限公司": {
+    "sponsor_en": "Changsha Lixing Pharmaceutical Technology Development Co., Ltd.",
+    "query_term": "Changsha Lixing   Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AstraZeneca AB/ 阿斯利康全球研发（中国）有限公司/ Vetter Development Services USA, Inc.": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Global R&D (China) Co., Ltd. / Vetter Development Services USA, Inc.",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
