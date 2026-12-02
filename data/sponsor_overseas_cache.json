@@ -17088,5 +17088,23 @@
     "query_term": "Beijing Tiancheng   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Regeneron Pharmaceuticals, Inc./ 爱恩康临床医学研究（北京）有限公司": {
+    "sponsor_en": "Regeneron Pharmaceuticals, Inc. / ICON Clinical Research (Beijing) Co., Ltd.",
+    "query_term": "Regeneron , Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都分迪药业有限公司": {
+    "sponsor_en": "Chengdu Fendi Pharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Fendi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "天长亿帆制药有限公司": {
+    "sponsor_en": "Tianchang Yifan Pharmaceutical Co., Ltd.",
+    "query_term": "Tianchang Yifan  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
