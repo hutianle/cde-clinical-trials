@@ -16890,5 +16890,23 @@
     "query_term": "Guangzhou Sinogen  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "辽宁成大生物股份有限公司/ 成大生物（本溪）有限公司": {
+    "sponsor_en": "Liaoning Chengda Biotechnology Co., Ltd. / Chengda Biotechnology (Benxi) Co., Ltd.",
+    "query_term": "Liaoning Chengda  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Shionogi & Co., Ltd./ 百时益医药研发（北京）有限公司/ Fuji Yakuhin Co., Ltd.": {
+    "sponsor_en": "Shionogi & Co., Ltd. / BPSI Pharmaceutical R&D (Beijing) Co., Ltd. / Fuji Yakuhin Co., Ltd.",
+    "query_term": "Shionogi & .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司/ Eurofins CDMO (former AmatsiDBI)": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Développement / Sanofi (China) Investment Co., Ltd. / Eurofins CDMO (former AmatsiDBI)",
+    "query_term": "Sanofi-Aventis Recherche & Développement",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
