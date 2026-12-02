@@ -17459,5 +17459,46 @@
     "query_term": "Shandong Quangang  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "ABIVAX S.A./ 艾昆纬医药科技（上海）有限公司/ Delpharm Lille S.A.S./ Creapharm Clinical Supplies": {
+    "sponsor_en": "ABIVAX S.A. / IQVIA Pharmaceutical Technology (Shanghai) Co., Ltd. / Delpharm Lille S.A.S. / Creapharm Clinical Supplies",
+    "query_term": "ABIVAX S.A.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03897543",
+      "NCT05507203",
+      "NCT05507216",
+      "NCT05535946",
+      "NCT06456593"
+    ]
+  },
+  "广州昂科免疫生物技术有限公司": {
+    "sponsor_en": "Guangzhou AngKeMianYi Bio JiShu Co., Ltd.",
+    "query_term": "Guangzhou AngKeMianYi Bio JiShu .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "辉大（上海）生物科技有限公司": {
+    "sponsor_en": "HuiDa ( Shanghai ) Biotechnology Co., Ltd.",
+    "query_term": "HuiDa ( Shanghai )  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Celgene Corporation/ 百时美施贵宝（中国）投资有限公司/ 无；无/ Fisher Clinical Services": {
+    "sponsor_en": "Celgene Corporation / Bristol Myers Squibb (China) Investment Co., Ltd. / &None; &None / Fisher Clinical Services",
+    "query_term": "Celgene Corporation",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT00337376",
+      "NCT00684242",
+      "NCT01629082",
+      "NCT01755975"
+    ]
+  },
+  "LENZ Therapeutics, Inc./ 箕星药业科技（上海）有限公司/ Rommelag CMO Holopack Verpackungstechnik GMBH": {
+    "sponsor_en": "LENZ Therapeutics, Inc. / Jixing Pharmaceutical Technology (Shanghai) Co., Ltd. / Rommelag CMO Holopack Verpackungstechnik GMBH",
+    "query_term": "LENZ Therapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
