@@ -16926,5 +16926,47 @@
     "query_term": "AstraZeneca AB",
     "has_us_site": false,
     "us_trials": []
+  },
+  "上海朗昇生物科技有限公司/ 朗信启昇（苏州）生物制药有限公司": {
+    "sponsor_en": "Shanghai Longsheng Biotechnology Co., Ltd. / Longxin Qisheng (Suzhou) Biopharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Longsheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京赛瑞谱顿制药有限公司/ 重庆莱美药业股份有限公司": {
+    "sponsor_en": "Nanjing Seraphim Pharmaceutical Co., Ltd. / Chongqing Lummy Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Seraphim  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Actelion Pharmaceuticals Ltd/ 强生（中国）投资有限公司/ Excella GmbH & Co. KG/ Janssen Pharmaceutica NV, Division Janssen Research and Development；Fisher Clinical Services GmbH/ Janssen Pharmaceutica NV, Division Janssen Research and Development; Fisher Clinical Services GmbH": {
+    "sponsor_en": "Actelion Pharmaceuticals Ltd / Johnson & Johnson (China) Investment Co., Ltd. / Excella GmbH & Co. KG / Janssen Pharmaceutica NV, Division Janssen Research and Development; Fisher Clinical Services GmbH / Janssen Pharmaceutica NV, Division Janssen Research and Development; Fisher Clinical Services GmbH",
+    "query_term": "Actelion  Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Janssen Research & Development, LLC/ 强生（中国）投资有限公司/ Cilag AG/ Janssen R&D, a Division of Janssen Pharmaceutica, NV; Fisher Clinical Services; Fisher Clinical Services GmbH; Catalent Germany Schorndorf GmbH; Catalent Pharma Solutions, LLC; Catalent CTS, LLC": {
+    "sponsor_en": "Janssen Research & Development, LLC / Johnson & Johnson (China) Investment Co., Ltd. / Cilag AG / Janssen R&D, a Division of Janssen Pharmaceutica, NV; Fisher Clinical Services; Fisher Clinical Services GmbH; Catalent Germany Schorndorf GmbH; Catalent Pharma Solutions, LLC; Catalent CTS, LLC",
+    "query_term": "Janssen Research & Development, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02833831",
+      "NCT03239561",
+      "NCT01959282",
+      "NCT03017781",
+      "NCT02846506"
+    ]
+  },
+  "宁波鲲鹏生物科技有限公司": {
+    "sponsor_en": "Ningbo Kunpeng Biotechnology Co., Ltd.",
+    "query_term": "Ningbo Kunpeng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江大学": {
+    "sponsor_en": "Zhejiang University",
+    "query_term": "Zhejiang University",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
