@@ -17397,5 +17397,43 @@
     "query_term": "Nippon Shinyaku .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Eli Lilly and Company/ Quotient Sciences - Philadelphia, LLC/ 美国礼来亚洲公司上海代表处": {
+    "sponsor_en": "Eli Lilly and Company / Quotient Sciences - Philadelphia, LLC / Shanghai Representative Office of Eli Lilly Asia Inc.",
+    "query_term": "Eli Lilly",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT07285018",
+      "NCT04521686",
+      "NCT04259346",
+      "NCT01981408",
+      "NCT05338476"
+    ]
+  },
+  "河北武罗药业有限公司": {
+    "sponsor_en": "Hebei Wuluo Pharmaceutical Co., Ltd.",
+    "query_term": "Hebei Wuluo  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "河南迈英诺医药科技有限公司": {
+    "sponsor_en": "Henan Mayinno Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Henan Mayinno   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Bristol-Myers Squibb Company/ 百时美施贵宝（中国）投资有限公司/ PATHEON INC.": {
+    "sponsor_en": "Bristol-Myers Squibb Company / Bristol Myers Squibb (China) Investment Co., Ltd. / PATHEON INC.",
+    "query_term": "Bristol-Myers Squibb Company",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Janssen-Cilag International NV/ 强生（中国）投资有限公司/ Cilag AG/ Cilag AG；Fisher Clinical Services ；Fisher Clinical Services；Fisher Clinical Services；Janssen Pharmaceutica, NV, Division Janssen Research & Development": {
+    "sponsor_en": "Janssen-Cilag International NV / Johnson & Johnson (China) Investment Co., Ltd. / Cilag AG / Cilag AG; Fisher Clinical Services ; Fisher Clinical Services; Fisher Clinical Services; Janssen Pharmaceutica, NV, Division Janssen Research & Development",
+    "query_term": "Janssen-Cilag International NV",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT00111189"
+    ]
   }
 }
