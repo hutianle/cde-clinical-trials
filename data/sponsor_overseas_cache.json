@@ -17242,5 +17242,41 @@
     "query_term": "Nanning Duoling  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "荣昌生物制药（烟台）有限公司/ 荣昌生物制药（烟台）股份有限公司": {
+    "sponsor_en": "RongChang Biopharma (YanTai) Co., Ltd. / Rongchang Biopharmaceutical (Yantai) Co., Ltd.",
+    "query_term": "RongChang Biopharma (YanTai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "格林免疫科学有限公司": {
+    "sponsor_en": "GeLinMianYiKeXue Co., Ltd.",
+    "query_term": "GeLinMianYiKeXue .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "GlaxoSmithKline (Ireland) Limited/ 葛兰素史克（中国）投资有限公司/ Glaxo Operations UK Ltd": {
+    "sponsor_en": "GlaxoSmithKline (Ireland) Limited / GlaxoSmithKline (China) Investment Co., Ltd. / Glaxo Operations UK Ltd",
+    "query_term": "GlaxoSmithKline (Ireland)",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "慕恩（广州）生物科技有限公司": {
+    "sponsor_en": "MuEn ( Guangzhou ) Biotechnology Co., Ltd.",
+    "query_term": "MuEn ( Guangzhou )  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "华领医药技术（上海）有限公司/ 上海迪赛诺生物医药有限公司": {
+    "sponsor_en": "HuaLing Pharmaceuticals JiShu ( Shanghai ) Co., Ltd. / Shanghai DiSaiNuo Biomedicine Co., Ltd.",
+    "query_term": "HuaLing  JiShu ( Shanghai ) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "一力制药股份有限公司": {
+    "sponsor_en": "YiLi Pharmaceutical Co., Ltd.",
+    "query_term": "YiLi  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
