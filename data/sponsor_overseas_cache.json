@@ -16842,5 +16842,23 @@
     "query_term": "Wuxi Heyu   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "安徽金太阳生化药业有限公司": {
+    "sponsor_en": "Anhui Jintaisun Biochemical Pharmaceutical Co., Ltd.",
+    "query_term": "Anhui Jintaisun Biochemical  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Wockhardt Bio AG/ 富启睿医药研发（北京）有限公司/ ACS Dobfar SpA": {
+    "sponsor_en": "Wockhardt Bio AG / Fukirui Pharmaceutical R&D (Beijing) Co., Ltd. / ACS Dobfar SpA",
+    "query_term": "Wockhardt Bio AG",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "四川大学华西医院/ 成都力思特制药股份有限公司/ 霍尔果斯邀月咨询有限公司": {
+    "sponsor_en": "West China Hospital, Sichuan University / Chengdu Lisi Special Pharmaceutical Co., Ltd. / Horgos Yaoyue Consulting Co., Ltd.",
+    "query_term": "West China Hospital, Sichuan University",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
