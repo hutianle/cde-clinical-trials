@@ -16908,5 +16908,23 @@
     "query_term": "Sanofi-Aventis Recherche & Développement",
     "has_us_site": false,
     "us_trials": []
+  },
+  "联生药（扬州）生物医药有限公司": {
+    "sponsor_en": "Liansheng Pharmaceutical (Yangzhou) Biomedical Co., Ltd.",
+    "query_term": "Liansheng  (Yangzhou)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海鼎新基因科技有限公司/ 和元生物技术（上海）股份有限公司": {
+    "sponsor_en": "Shanghai Dingxin Gene Technology Co., Ltd. / HeYuan Biotechnology (Shanghai) Co., Ltd.",
+    "query_term": "Shanghai Dingxin Gene  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AstraZeneca AB/ 阿斯利康投资（中国）有限公司/ Patheon Manufacturing Services LLC": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Investment (China) Co., Ltd. / Patheon Manufacturing Services LLC",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
