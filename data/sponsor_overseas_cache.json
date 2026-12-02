@@ -17106,5 +17106,29 @@
     "query_term": "Tianchang Yifan  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "北京贝来生物科技有限公司": {
+    "sponsor_en": "Beijing Beilai Biotechnology Co., Ltd.",
+    "query_term": "Beijing Beilai  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏奥赛康生物医药有限公司": {
+    "sponsor_en": "Jiangsu Aosaikang Biopharmaceutical Co., Ltd.",
+    "query_term": "Jiangsu Aosaikang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海信致医药科技有限公司/ 上海勉亦生物科技有限公司": {
+    "sponsor_en": "Shanghai Xinzhi Pharmaceutical Technology Co., Ltd. / Shanghai Mianyi Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Xinzhi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "四川思路康瑞药业有限公司/ 江苏康宁杰瑞生物制药有限公司": {
+    "sponsor_en": "Sichuan Sisi Kangrui Pharmaceutical Co., Ltd. / Jiangsu Hengrui Medicine Co., Ltd.",
+    "query_term": "Sichuan Sisi Kangrui  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
