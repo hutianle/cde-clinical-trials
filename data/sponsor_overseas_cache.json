@@ -16728,5 +16728,17 @@
     "query_term": "Hefei Medical Engineering  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "苏州沙砾生物科技有限公司/ 上海沙砾生物科技有限公司": {
+    "sponsor_en": "Suzhou Shali Biotechnology Co., Ltd. / Shanghai Shali Biotechnology Co., Ltd.",
+    "query_term": "Suzhou Shali  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海君实生物医药科技股份有限公司/ 苏州君盟生物医药科技有限公司/ 上海君实生物工程有限公司/ 苏州众合生物医药科技有限公司": {
+    "sponsor_en": "Shanghai Junshi Biosciences Co., Ltd. / Suzhou Junmeng Biomedical Technology Co., Ltd. / Shanghai Junshi Biosciences Co., Ltd. / Suzhou Zhonghe Biomedical Technology Co., Ltd.",
+    "query_term": "Shanghai Junshi Biosciences .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
