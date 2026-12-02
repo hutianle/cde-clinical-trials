@@ -17004,5 +17004,41 @@
     "query_term": "Nanjing KeFeiPing  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Astrazeneca AB/ 阿斯利康全球研发（中国）有限公司/ Patheon UK Ltd": {
+    "sponsor_en": "Astrazeneca AB / AstraZeneca Global R&D (China) Co., Ltd. / Patheon UK Ltd",
+    "query_term": "Astrazeneca AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "山东鲁宁药业有限公司": {
+    "sponsor_en": "Shandong Luning Pharmaceutical Co., Ltd.",
+    "query_term": "Shandong Luning  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "四川乐乐药业科技开发有限公司": {
+    "sponsor_en": "Sichuan Lele Pharmaceutical Technology Development Co., Ltd.",
+    "query_term": "Sichuan Lele   Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "首都医科大学附属北京儿童医院": {
+    "sponsor_en": "Beijing Children's Hospital Affiliated to Capital Medical University",
+    "query_term": "Beijing Children's Hospital Affiliated to Capital Medical University",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Novartis Europharm Limited/ Novartis Pharma Stein AG/ 北京诺华制药有限公司": {
+    "sponsor_en": "Novartis Europharm Limited / Novartis Pharma Stein AG / Novartis Pharmaceuticals (Beijing) Co., Ltd.",
+    "query_term": "Novartis",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03881696",
+      "NCT02852239",
+      "NCT00743288",
+      "NCT00411242",
+      "NCT00419770"
+    ]
   }
 }
