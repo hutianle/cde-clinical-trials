@@ -16968,5 +16968,41 @@
     "query_term": "Zhejiang University",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Propella Therapeutics, Inc./ 江苏奥赛康药业有限公司/ Frontage Laboratories, Inc.": {
+    "sponsor_en": "Propella Therapeutics, Inc. / Jiangsu Ausonpharm Pharmaceutical Co., Ltd. / Frontage Laboratories, Inc.",
+    "query_term": "Propella Therapeutics, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海赛傲生物技术有限公司": {
+    "sponsor_en": "Shanghai SaiAo Bio JiShu Co., Ltd.",
+    "query_term": "Shanghai SaiAo Bio JiShu .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "LianBio Development (HK) Limited/ 上海联拓生物科技有限公司/ Alcami Carolinas Corporation": {
+    "sponsor_en": "LianBio Development (HK) Limited / Shanghai LianTuo Biotechnology Co., Ltd. / Alcami Carolinas Corporation",
+    "query_term": "LianBio Development (HK)",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京普祺医药科技有限公司": {
+    "sponsor_en": "Beijing PuQi Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Beijing PuQi   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Alexion Pharmaceuticals Inc./ 阿斯利康全球研发（中国）有限公司/ Alexion Athlone Manufacturing Facility (AAMF)": {
+    "sponsor_en": "Alexion Pharmaceuticals Inc. / AstraZeneca Global R&D (China) Co., Ltd. / Alexion Athlone Manufacturing Facility (AAMF)",
+    "query_term": "Alexion  Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京柯菲平制药有限公司/ 南京柯菲平盛辉制药有限公司/ 江苏柯菲平医药股份有限公司/ 西藏那菲药业有限公司": {
+    "sponsor_en": "Nanjing KeFeiPing Pharmaceutical Co., Ltd. / Nanjing Keffi Ping ShengHui Pharmaceutical Co., Ltd. / Jiangsu Kefeiping Pharmaceutical Co., Ltd. / XiZangNaFei Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing KeFeiPing  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
