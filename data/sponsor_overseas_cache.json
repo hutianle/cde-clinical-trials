@@ -16746,5 +16746,35 @@
     "query_term": "Amgen Inc.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "石家庄杏泽医药科技有限公司/ 石家庄鹏海制药股份有限公司": {
+    "sponsor_en": "Shijiazhuang Xingze Pharmaceutical Technology Co., Ltd. / Shijiazhuang Penghai Pharmaceutical Co., Ltd.",
+    "query_term": "Shijiazhuang Xingze   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中国药科大学": {
+    "sponsor_en": "During the two days of visiting from May 27-28, 2021, the delegation of Vland Technical Committee visited two advanced educational institutions and a research institute in Nanjing, China. First stop: China Pharmaceutical University (CPU)",
+    "query_term": "During the two days of visiting from May 27-28, 2021, the delegation of Vland Technical Committee visited two advanced educational institutions and a research institute in Nanjing, China. First stop: China  University (CPU)",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海优替济生生物医药有限公司": {
+    "sponsor_en": "Shanghai UTC Therapeutics LLC",
+    "query_term": "Shanghai UTC Therapeutics LLC",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "石药集团中奇制药技术（石家庄）有限公司/ 北京抗创联生物制药技术研究有限公司": {
+    "sponsor_en": "Shiyao Group Zhongqi Pharmaceutical Technology (Shijiazhuang) Co., Ltd. / Beijing Kangchuanglian Biopharmaceutical Technology Research Co., Ltd.",
+    "query_term": "Shiyao  Zhongqi   (Shijiazhuang) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "兆科（香港）眼科药物有限公司/ 兆科（广州）眼科药物有限公司/ 意克塞威逊公司": {
+    "sponsor_en": "Zhaoke (Hong Kong) Ophthalmology Pharmaceutical Co., Ltd. / Zhaoke (Guangzhou) Ophthalmology Pharmaceutical Co., Ltd. / Exxat Corporation",
+    "query_term": "Zhaoke (Hong Kong) Ophthalmology  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
