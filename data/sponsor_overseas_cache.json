@@ -17500,5 +17500,57 @@
     "query_term": "LENZ Therapeutics, Inc.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "拓创生物科技（江苏）有限公司": {
+    "sponsor_en": "Tuochuang Biotechnology (Jiangsu) Co., Ltd.",
+    "query_term": "Tuochuang  (Jiangsu) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "益承康泰（厦门）生物科技有限公司": {
+    "sponsor_en": "Yicheng Kangtai (Xiamen) Biotechnology Co., Ltd.",
+    "query_term": "Yicheng Kangtai (Xiamen)  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Santhera Pharmaceuticals (Switzerland) Ltd/ 曙方（上海）医药科技有限公司/ Purna Pharmaceuticals SA": {
+    "sponsor_en": "Santhera Pharmaceuticals (Switzerland) Ltd / Shufang (Shanghai) Pharmaceutical Technology Co., Ltd. / Purna Pharmaceuticals SA",
+    "query_term": "Santhera  (Switzerland) Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Brii Biosciences Limited/ 腾盛博药医药技术（北京）有限公司/ Ajinomoto Althea, Inc.": {
+    "sponsor_en": "Brii Biosciences Limited / Terns Pharmaceuticals (Beijing) Co., Ltd. / Ajinomoto Althea, Inc.",
+    "query_term": "Brii Biosciences",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06057012",
+      "NCT05780424",
+      "NCT04501978",
+      "NCT04518410"
+    ]
+  },
+  "西南药业股份有限公司": {
+    "sponsor_en": "Southwest Pharmaceutical Co., Ltd.",
+    "query_term": "Southwest  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "UCB Pharma S.A./ 优时比贸易（上海）有限公司": {
+    "sponsor_en": "UCB Pharma S.A. / U-TIMES Trading (Shanghai) Co., Ltd.",
+    "query_term": "UCB",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01087788",
+      "NCT04715646",
+      "NCT01408576",
+      "NCT03928743"
+    ]
+  },
+  "上海谷森医药有限公司/ 南昌谷森生物制药有限公司": {
+    "sponsor_en": "Shanghai Gusen Pharmaceutical Co., Ltd. / Nanchang Gussen Biopharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Gusen  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
