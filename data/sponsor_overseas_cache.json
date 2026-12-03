@@ -17552,5 +17552,17 @@
     "query_term": "Shanghai Gusen  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "广东省中医院": {
+    "sponsor_en": "Guangdong Provincial Hospital of Traditional Chinese Medicine",
+    "query_term": "Guangdong Provincial Hospital of Traditional Chinese Medicine",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "原启生物科技（上海）有限责任公司": {
+    "sponsor_en": "Yuanqi Biotechnology (Shanghai) Co., Ltd.",
+    "query_term": "Yuanqi  (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
