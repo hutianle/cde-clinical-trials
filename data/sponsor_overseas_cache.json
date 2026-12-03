@@ -17672,5 +17672,59 @@
     "query_term": "Merck Sharp & Dohme B.V.",
     "has_us_site": false,
     "us_trials": []
+  },
+  "北京立康生命科技有限公司": {
+    "sponsor_en": "Beijing Likang Life Science & Technology Co., Ltd.",
+    "query_term": "Beijing Likang Life Science &  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Sirtex Medical Pty Ltd/ Sirtex Singapore Manufacturing Pte Ltd/ 远大医药（中国）有限公司": {
+    "sponsor_en": "Sirtex Medical Pty Ltd / Sirtex Singapore Manufacturing Pte Ltd / Grand Pharmaceutical (China) Co., Ltd.",
+    "query_term": "Sirtex Medical Pty Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海朗昇生物科技有限公司": {
+    "sponsor_en": "Shanghai Longsheng Biotechnology Co., Ltd.",
+    "query_term": "Shanghai Longsheng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "药谷（温州）科技发展有限公司": {
+    "sponsor_en": "Yaogu (Wenzhou) Technology Development Co., Ltd.",
+    "query_term": "Yaogu (Wenzhou)  Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Boehringer Ingelheim International GmbH/ 勃林格殷格翰(中国)投资有限公司/ Boehringer Ingelheim Pharma GmbH & Co.KG/ NA": {
+    "sponsor_en": "Boehringer Ingelheim International GmbH / Boehringer Ingelheim (China) Investment Co., Ltd. / Boehringer Ingelheim Pharma GmbH & Co.KG / NA",
+    "query_term": "Boehringer Ingelheim",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03338803",
+      "NCT00060801",
+      "NCT02999178",
+      "NCT04086121",
+      "NCT05957198"
+    ]
+  },
+  "Bayer AG/ 拜耳医药保健有限公司/ Baxter Pharmaceutical Solutions, LLC; Catalent Indiana, LLC/ Fisher Clinical Services GmbH": {
+    "sponsor_en": "Bayer AG / Bayer Healthcare, LLC / Baxter Pharmaceutical Solutions, LLC; Catalent Indiana, LLC / Fisher Clinical Services GmbH",
+    "query_term": "Bayer AG",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Cloudbreak Therapeutics, LLC/ 拨云生物医药科技（广州）有限公司/ Woodstock Sterile Solutions, Inc.": {
+    "sponsor_en": "Cloudbreak Therapeutics, LLC / Boyun Biomedicine Technology (Guangzhou) Co., Ltd. / Woodstock Sterile Solutions, Inc.",
+    "query_term": "Cloudbreak Therapeutics, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05456425",
+      "NCT03049852",
+      "NCT05261386",
+      "NCT04884256",
+      "NCT04884243"
+    ]
   }
 }
