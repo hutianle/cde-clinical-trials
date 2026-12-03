@@ -17594,5 +17594,35 @@
     "query_term": "Haining Lushheng   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "烟台鲁银药业有限公司": {
+    "sponsor_en": "Yantai Luyin Pharmaceutical Co., Ltd.",
+    "query_term": "Yantai Luyin  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州创胜医药集团有限公司": {
+    "sponsor_en": "Suzhou Chuangsheng Pharmaceutical Group Co., Ltd.",
+    "query_term": "Suzhou Chuangsheng   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "太景医药研发（北京）有限公司": {
+    "sponsor_en": "Taijing Pharmaceutical R&D (Beijing) Co., Ltd.",
+    "query_term": "Taijing  R&D (Beijing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Anthos Therapeutics, Inc./ 富启睿医药研发（北京）有限公司/ Lonza AG Site Sterile Production/ INCOG BioPharma Services": {
+    "sponsor_en": "Anthos Therapeutics, Inc. / Fukirui Pharmaceutical R&D (Beijing) Co., Ltd. / Lonza AG Site Sterile Production / INCOG BioPharma Services",
+    "query_term": "Anthos Therapeutics, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05171049",
+      "NCT05712200",
+      "NCT05171075",
+      "NCT04755283",
+      "NCT04213807"
+    ]
   }
 }
