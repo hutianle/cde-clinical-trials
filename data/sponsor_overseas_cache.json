@@ -17624,5 +17624,53 @@
       "NCT04755283",
       "NCT04213807"
     ]
+  },
+  "宁夏康亚药业股份有限公司": {
+    "sponsor_en": "Ningxia Kangya Pharmaceutical Co., Ltd.",
+    "query_term": "Ningxia Kangya  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Pfizer Inc/ 辉瑞投资有限公司/ Hovione FarmaCiencia SA": {
+    "sponsor_en": "Pfizer Inc / Pfizer Inc. / Hovione FarmaCiencia SA",
+    "query_term": "Pfizer Inc",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏康缘药业股份有限公司/ 中国科学院上海药物研究所": {
+    "sponsor_en": "Jiangsu Kanion Pharmaceutical Co Ltd / Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+    "query_term": "Jiangsu Kanion  Co Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Merck Sharp & Dohme B.V./ MSD International GmbH, T/A MSD Ireland (Brinny)/ Schering-Plough Labo N.V./ 默沙东研发（中国）有限公司": {
+    "sponsor_en": "Merck Sharp & Dohme B.V. / MSD International GmbH, T / A MSD Ireland (Brinny) / Schering-Plough Labo N.V. / Merck Research Laboratories (China) Co., Ltd.",
+    "query_term": "Merck Sharp & Dohme B.V.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Amgen Inc./ Patheon Inc./ Celgene International Sarl/ 安进生物技术咨询（上海）有限公司": {
+    "sponsor_en": "Amgen Inc. / Patheon Inc. / Celgene International Sarl / Amgen Biotechnology Consulting (Shanghai) Co., Ltd.",
+    "query_term": "Amgen Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "东亚荣养株式会社/ 北京希而欧生物医药开发有限公司/ 日东电工株式会社东北事业所": {
+    "sponsor_en": "Toa-Eiyo Co., Ltd. / Beijing Xierou Biopharmaceutical Development Co., Ltd. / Nitto Denko Corporation Tohoku Office",
+    "query_term": "Toa-Eiyo .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "方拓生物科技（苏州）有限公司": {
+    "sponsor_en": "Fangtuo Biotechnology (Suzhou) Co., Ltd.",
+    "query_term": "Fangtuo  (Suzhou) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Merck Sharp & Dohme B.V./ N.V.Organon/ Schering-Plough Labo N.V./ 默沙东研发（中国）有限公司": {
+    "sponsor_en": "Merck Sharp & Dohme B.V. / N.V.Organon / Schering-Plough Labo N.V. / Merck Research Laboratories (China) Co., Ltd.",
+    "query_term": "Merck Sharp & Dohme B.V.",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
