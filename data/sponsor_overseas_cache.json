@@ -17726,5 +17726,59 @@
       "NCT04884256",
       "NCT04884243"
     ]
+  },
+  "浥眸生物科技（上海）有限责任公司": {
+    "sponsor_en": "Yimu Biotechnology (Shanghai) Co., Ltd.",
+    "query_term": "Yimu  (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京天广实生物技术股份有限公司/ 北京华放天实生物制药有限责任公司": {
+    "sponsor_en": "Beijing Tianguangshi Biotechnology Co., Ltd. / Beijing Huafang Tianshi Biopharmaceutical Co., Ltd.",
+    "query_term": "Beijing Tianguangshi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "URSAPHARM Arzneimittel GmbH/ 深圳市瑞霖医药有限公司": {
+    "sponsor_en": "URSAPHARM Arzneimittel GmbH / Shenzhen Ruilin Pharmaceutical Co., Ltd.",
+    "query_term": "URSAPHARM Arzneimittel GmbH",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "赣州和美药业有限公司/ 天津合美医药科技有限公司": {
+    "sponsor_en": "Ganzhou Hemei Pharmaceutical Co., Ltd. / Tianjin Hemei Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Ganzhou Hemei  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Idorsia Pharmaceuticals Deutschland GmbH/ 江苏先声药业有限公司/ Farmea/ Fareva Amboise": {
+    "sponsor_en": "Idorsia Pharmaceuticals Deutschland GmbH / Jiangsu Simcere Pharmaceutical Co., Ltd. / Farmea / Fareva Amboise",
+    "query_term": "Simcere",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06792552",
+      "NCT06375044",
+      "NCT05781360",
+      "NCT05940883",
+      "NCT05569057"
+    ]
+  },
+  "Eli Lilly and Company/ 礼来苏州制药有限公司/ Patheon Italia S.P.A": {
+    "sponsor_en": "Eli Lilly and Company / Lilly Suzhou Pharmaceutical Co.,Ltd / Patheon Italia S.P.A",
+    "query_term": "Eli Lilly",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT01155661",
+      "NCT05727072",
+      "NCT03519945",
+      "NCT00575666",
+      "NCT07598370"
+    ]
+  },
+  "台新药股份有限公司/ 远大医药（中国）有限公司/ 景德制药股份有限公司": {
+    "sponsor_en": "Taishin Pharmaceutical Co., Ltd. / Grand Pharmaceutical (China) Co., Ltd. / Jingde Pharmaceutical Co., Ltd.",
+    "query_term": "Taishin  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
