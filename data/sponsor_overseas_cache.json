@@ -17780,5 +17780,23 @@
     "query_term": "Taishin  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Anthos Therapeutics, Inc./ 艾昆纬医药科技（上海）有限公司/ Lonza AG Site Sterile Production": {
+    "sponsor_en": "Anthos Therapeutics, Inc. / IQVIA Pharmaceutical Technology (Shanghai) Co., Ltd. / Lonza AG Site Sterile Production",
+    "query_term": "Anthos Therapeutics, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05171049",
+      "NCT04213807",
+      "NCT04755283",
+      "NCT05171075",
+      "NCT05421533"
+    ]
+  },
+  "上海上药中西制药有限公司": {
+    "sponsor_en": "Shanghai Shyndec Pharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Shyndec  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
