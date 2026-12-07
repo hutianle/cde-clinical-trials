@@ -17842,5 +17842,39 @@
     "us_trials": [
       "NCT04644185"
     ]
+  },
+  "Daiichi Sankyo, Inc./ 第一三共（中国）投资有限公司/ Daiichi Sankyo Co., Ltd.": {
+    "sponsor_en": "Daiichi Sankyo, Inc. / Daiichi Sankyo (China) Investment Co., Ltd. / Daiichi Sankyo Co., Ltd.",
+    "query_term": "Daiichi Sankyo, Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Astellas Pharma Global Development, Inc./ 安斯泰来（北京）医药研发有限公司/ 不适用": {
+    "sponsor_en": "Astellas Pharma Global Development, Inc. / Astellas (Beijing) Pharmaceutical R&D Co., Ltd. / N/A",
+    "query_term": "Astellas Pharma Global Development, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04305184",
+      "NCT04003142",
+      "NCT05719558"
+    ]
+  },
+  "江苏普莱医药生物技术有限公司": {
+    "sponsor_en": "Jiangsu Puli Pharmaceutical Biotechnology Co., Ltd.",
+    "query_term": "Jiangsu Puli   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "F. Hoffmann-La Roche Ltd/ 罗氏（中国）投资有限公司/ F. Hoffmann -La Roche Ltd": {
+    "sponsor_en": "F. Hoffmann-La Roche Ltd / Roche (China) Investment Co., Ltd. / F. Hoffmann -La Roche Ltd",
+    "query_term": "F. Hoffmann-La Roche Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "湖北生物医药产业技术研究院有限公司/ 武汉人福利康药业有限公司": {
+    "sponsor_en": "Hubei Biomedical Industry Technology Research Institute Co., Ltd. / Wuhan Renfulikang Pharmaceutical Co., Ltd.",
+    "query_term": "Humanwell",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
