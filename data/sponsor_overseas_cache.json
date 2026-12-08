@@ -17876,5 +17876,41 @@
     "query_term": "Humanwell",
     "has_us_site": false,
     "us_trials": []
+  },
+  "希格生科（深圳）有限公司": {
+    "sponsor_en": "Hygene Biotech (Shenzhen) Co., Ltd.",
+    "query_term": "Hygene Biotech (Shenzhen) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "F. Hoffmann-La Roche Ltd/ 罗氏（中国）投资有限公司/ August Bioservices, LLC": {
+    "sponsor_en": "F. Hoffmann-La Roche Ltd / Roche (China) Investment Co., Ltd. / August Bioservices, LLC",
+    "query_term": "F. Hoffmann-La Roche Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都星睿菁烜生物科技有限公司": {
+    "sponsor_en": "Chengdu Xingrui Jingxuan Biotechnology Co., Ltd.",
+    "query_term": "Chengdu Xingrui Jingxuan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "三迭纪（上海）医药科技有限公司": {
+    "sponsor_en": "Triassic (Shanghai) Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Triassic (Shanghai)   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中生康元生物科技（北京）有限公司": {
+    "sponsor_en": "ZhongSheng KangYuan Biotechnology (Beijing) Co., Ltd.",
+    "query_term": "ZhongSheng KangYuan  (Beijing) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江阴贝瑞森制药有限公司/ 上海合全医药有限公司": {
+    "sponsor_en": "Jiangyin Berison Pharmaceutical Co., Ltd. / Shanghai Hovione Pharmaceutical Co., Ltd.",
+    "query_term": "Jiangyin Berison  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
