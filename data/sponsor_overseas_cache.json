@@ -17912,5 +17912,45 @@
     "query_term": "Jiangyin Berison  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Curium US LLC/ 科锐霖（上海）医药有限公司/ Curium Finland Oy": {
+    "sponsor_en": "Curium US LLC / Coring (Shanghai) Pharmaceutical Co., Ltd. / Curium Finland Oy",
+    "query_term": "Curium US LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06235151",
+      "NCT07842172",
+      "NCT06377371",
+      "NCT05204927",
+      "NCT05653856"
+    ]
+  },
+  "Pfizer Inc./ 辉瑞投资有限公司/ Renaissance Lakewood, LLC": {
+    "sponsor_en": "Pfizer Inc. / Pfizer Inc. / Renaissance Lakewood, LLC",
+    "query_term": "Pfizer Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "重庆复创医药研究有限公司/ 上海复尚慧创医药研究有限公司": {
+    "sponsor_en": "Chongqing Fuchuang Pharmaceutical Research Co., Ltd. / Shanghai Fushang Huichuang Pharmaceutical Research Co., Ltd.",
+    "query_term": "Chongqing Fuchuang  Research .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Ocular Therapeutix Inc./ 上海蔼睦医疗科技有限公司/ Ocular Therapeutix, Inc./ Packaging Coordinators LLC": {
+    "sponsor_en": "Ocular Therapeutix Inc. / Shanghai Aimu Medical Technology Co., Ltd. / Ocular Therapeutix, Inc. / Packaging Coordinators LLC",
+    "query_term": "Ocular Therapeutix Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江海正药业股份有限公司/ 再鼎医药（上海）有限公司": {
+    "sponsor_en": "Zhejiang Hisun Pharmaceutical Co., Ltd. / Zai Lab (Shanghai) Co., Ltd.",
+    "query_term": "Hisun",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02087917",
+      "NCT01733082",
+      "NCT03625401"
+    ]
   }
 }
