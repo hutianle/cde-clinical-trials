@@ -17952,5 +17952,14 @@
       "NCT01733082",
       "NCT03625401"
     ]
+  },
+  "Provention Bio, Inc/ 杭州中美华东制药有限公司/ Ajinomoto Bio-Pharma Services, Inc./ Almac Clinical Services LLC": {
+    "sponsor_en": "Provention Bio, Inc / Hangzhou Sino-American Huadong Pharmaceutical Co., Ltd. / Ajinomoto Bio-Pharma Services, Inc. / Almac Clinical Services LLC",
+    "query_term": "Provention Bio, Inc",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03955666",
+      "NCT03875729"
+    ]
   }
 }
