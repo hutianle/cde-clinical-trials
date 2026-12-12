@@ -17991,5 +17991,41 @@
     "query_term": "Xingji  (Suzhou) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "亚宝药业集团股份有限公司/ 苏州亚宝药物研发有限公司": {
+    "sponsor_en": "Apeloa Pharmaceutical Co., Ltd. / Suzhou Apeloa Pharmaceutical Research and Development Co., Ltd.",
+    "query_term": "Apeloa  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海嘉坦医药科技有限公司": {
+    "sponsor_en": "Shanghai Jiatan Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Jiatan   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "泊诺（天津）创新医药研究有限公司": {
+    "sponsor_en": "Pono (Tianjin) Innovative Pharmaceutical Research Co., Ltd.",
+    "query_term": "Pono (Tianjin) Innovative  Research .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "武汉友芝友生物制药股份有限公司": {
+    "sponsor_en": "Wuhan Youke Biological Pharmaceutical Co., Ltd.",
+    "query_term": "Wuhan Youke Biological  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "天劢源和生物医药（上海）有限公司": {
+    "sponsor_en": "Tianyuan Bio-Pharmaceutical (Shanghai) Co., Ltd.",
+    "query_term": "Tianyuan Bio- (Shanghai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南宁吉锐生物医药有限责任公司/ 浙江瀛康生物医药有限公司": {
+    "sponsor_en": "Nanning Jirui Biopharmaceutical Co., Ltd. / Zhejiang Yingkang Biopharmaceutical Co., Ltd.",
+    "query_term": "Nanning Jirui  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
