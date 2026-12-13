@@ -18027,5 +18027,23 @@
     "query_term": "Nanning Jirui  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "合肥即安医药研究有限公司": {
+    "sponsor_en": "Hefei Jianan Pharmaceutical Research Co., Ltd.",
+    "query_term": "Hefei Jianan  Research .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "宁波荣安生物药业有限公司": {
+    "sponsor_en": "Ningbo Rong'an Biopharmaceutical Co., Ltd.",
+    "query_term": "Ningbo Rong'an  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AbbVie Deutschland GmbH & Co.KG/ AbbVie Ireland NL B.V./ AbbVie S.r.l/ 艾伯维医药贸易（上海）有限公司": {
+    "sponsor_en": "AbbVie Deutschland GmbH & Co.KG / AbbVie Ireland NL B.V. / AbbVie S.r.l / AbbVie Pharmaceuticals Trading (Shanghai) Co., Ltd.",
+    "query_term": "AbbVie Deutschland GmbH & Co.KG",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
