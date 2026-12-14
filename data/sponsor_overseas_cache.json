@@ -18045,5 +18045,65 @@
     "query_term": "AbbVie Deutschland GmbH & Co.KG",
     "has_us_site": false,
     "us_trials": []
+  },
+  "科维息（上海）医药有限责任公司": {
+    "sponsor_en": "KeWeiXi ( Shanghai ) Pharmaceuticals Co., Ltd.",
+    "query_term": "KeWeiXi ( Shanghai )  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Merck Sharp & Dohme LLC/ 默沙东研发（中国）有限公司/ MSD Ireland (Carlow)": {
+    "sponsor_en": "Merck Sharp & Dohme LLC / Merck Research Laboratories (China) Co., Ltd. / MSD Ireland (Carlow)",
+    "query_term": "Merck Sharp & Dohme LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05105100",
+      "NCT06655311",
+      "NCT04601857",
+      "NCT03776136",
+      "NCT01219387"
+    ]
+  },
+  "Boehringer Ingelheim International GmbH/ 勃林格殷格翰（中国）投资有限公司/ Boehringer Ingelheim Pharma GmbH & Co.KG": {
+    "sponsor_en": "Boehringer Ingelheim International GmbH / Boehringer Ingelheim (China) Investment Co., Ltd. / Boehringer Ingelheim Pharma GmbH & Co.KG",
+    "query_term": "Boehringer Ingelheim",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06136936",
+      "NCT05074875",
+      "NCT07430930",
+      "NCT01897532",
+      "NCT03977415"
+    ]
+  },
+  "AstraZeneca AB/ 阿斯利康全球研发（中国）有限公司/ Ajinomoto Althea, Inc.": {
+    "sponsor_en": "AstraZeneca AB / AstraZeneca Global R&D (China) Co., Ltd. / Ajinomoto Althea, Inc.",
+    "query_term": "AstraZeneca AB",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "百济神州（上海）生物科技有限公司": {
+    "sponsor_en": "BeiGene ( Shanghai ) Biotechnology Co., Ltd.",
+    "query_term": "BeiGene",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT05168930",
+      "NCT05604560",
+      "NCT04052854",
+      "NCT03301181",
+      "NCT05547399"
+    ]
+  },
+  "浙江鼎辉医药科技有限公司": {
+    "sponsor_en": "ZheJiangDingHui Pharmaceutical Technology Co., Ltd.",
+    "query_term": "ZheJiangDingHui   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "天津药物研究院有限公司/ 北京万年春生物医药高科技有限公司": {
+    "sponsor_en": "Tianjin Institute of Pharmaceutical Research Co., Ltd. / Beijing WanNianChun Biomedicine Gao Technology Co., Ltd.",
+    "query_term": "Tianjin Institute of  Research .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
