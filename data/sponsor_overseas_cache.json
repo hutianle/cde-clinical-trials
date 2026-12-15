@@ -18105,5 +18105,50 @@
     "query_term": "Tianjin Institute of  Research .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Takeda Development Center Americas, Inc./ 武田亚太生物医药研发有限公司/ Patheon Italia S.p.A./ AndersonBrecon Inc.d/b/a PCI Pharma Services": {
+    "sponsor_en": "Takeda Development Center Americas, Inc. / Takeda Asia Pacific Biomedical R&D Co., Ltd. / Patheon Italia S.p.A. / AndersonBrecon Inc.d / b / a PCI Pharma Services",
+    "query_term": "Takeda Development Center Americas, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT03879135",
+      "NCT05714969",
+      "NCT04759833",
+      "NCT06236009"
+    ]
+  },
+  "成都恩沐生物科技有限公司/ 海正生物制药有限公司/ 浙江博锐生物制药有限公司": {
+    "sponsor_en": "Chengdu Enmu Biotechnology Co., Ltd. / Hisun Biopharmaceutical Co., Ltd. / Zhejiang Borui Biopharmaceuticals Co., Ltd.",
+    "query_term": "Hisun",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02087917",
+      "NCT01733082",
+      "NCT03625401"
+    ]
+  },
+  "F.Hoffmann-La Roche Ltd/ 罗氏（中国）投资有限公司": {
+    "sponsor_en": "F.Hoffmann-La Roche Ltd / Roche (China) Investment Co., Ltd.",
+    "query_term": "F.Hoffmann-La Roche Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Biogen Inc./ 渤健生物科技（上海）有限公司/ Vetter Pharma-Fertigung GmbH & Co. KG": {
+    "sponsor_en": "Biogen Inc. / Biogen (Shanghai) Co., Ltd. / Vetter Pharma-Fertigung GmbH & Co. KG",
+    "query_term": "Biogen Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "西安奥立泰医药科技有限公司": {
+    "sponsor_en": "Xi'an Aolitae Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Xi'an Aolitae   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海荣盛生物药业有限公司": {
+    "sponsor_en": "Shanghai Rongsheng Biological Pharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Rongsheng Biological  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
