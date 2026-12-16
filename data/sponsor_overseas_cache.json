@@ -18150,5 +18150,29 @@
     "query_term": "Shanghai Rongsheng Biological  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "江苏正大天晴药业股份有限公司/ 正大天晴药业集团股份有限公司": {
+    "sponsor_en": "Jiangsu Zhengda Tianqing Pharmaceutical Co., Ltd. / Zhengda Tianqing Pharmaceutical Group Co., Ltd.",
+    "query_term": "Jiangsu Zhengda Tianqing  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海医药集团股份有限公司/ 上海医药集团（本溪） 北方药业有限公司": {
+    "sponsor_en": "Shanghai Pharmaceutical Group Co., Ltd. / Shanghai Pharmaceutical Group (Benxi) Northern Pharmaceutical Co., Ltd.",
+    "query_term": "Shanghai   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中国人民解放军军事科学院军事医学研究院生物工程研究所/ 四川自豪时代药业有限公司": {
+    "sponsor_en": "Institute of Bioengineering, Academy of Military Medical Sciences, Academy of Military Sciences, Chinese People's Liberation Army / Sichuan Zhaodai Pharmaceutical Co., Ltd.",
+    "query_term": "Institute of Bioengineering, Academy of Military Medical Sciences, Academy of Military Sciences, Chinese People's Liberation Army",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "BRITANNIA PHARMACEUTICALS LIMITED/ 翼思生物医药（苏州）有限公司/ CP PHARMACEUTICALS LIMITED/ LABORATOIRE AGUETTANT": {
+    "sponsor_en": "BRITANNIA PHARMACEUTICALS LIMITED / Yisheng Biopharmaceuticals (Suzhou) Co., Ltd. / CP PHARMACEUTICALS LIMITED / LABORATOIRE AGUETTANT",
+    "query_term": "BRITANNIA",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
