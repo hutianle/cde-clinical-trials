@@ -18275,5 +18275,47 @@
     "query_term": "Ruiyang  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "辰欣药业股份有限公司/ 广州玻思韬控释药业有限公司": {
+    "sponsor_en": "Chenxin Pharmaceutical Co., Ltd. / Guangzhou Bostar Controlled Release Pharmaceutical Co., Ltd.",
+    "query_term": "Chenxin  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "浙江瀛康生物医药有限公司": {
+    "sponsor_en": "Zhejiang Yingkang Biopharmaceutical Co., Ltd.",
+    "query_term": "Zhejiang Yingkang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京四环制药有限公司": {
+    "sponsor_en": "Beijing Sihuan Pharmaceutical Co., Ltd.",
+    "query_term": "Beijing Sihuan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海济煜医药科技有限公司/ 江苏济烨生物制药有限公司": {
+    "sponsor_en": "Shanghai Jiyu Pharmaceutical Technology Co., Ltd. / Jiangsu Jiyue Biopharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Jiyu   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "湖南赛隆药业有限公司": {
+    "sponsor_en": "Hunan Sailun Pharmaceutical Co., Ltd.",
+    "query_term": "Hunan Sailun  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京泽辉辰星生物科技有限公司": {
+    "sponsor_en": "Beijing Zehui Chenxing Biotechnology Co., Ltd.",
+    "query_term": "Beijing Zehui Chenxing  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "宁波文达医药科技有限公司/ 湖南恒雅医药科技有限公司": {
+    "sponsor_en": "Ningbo Wenda Pharmaceutical Technology Co., Ltd. / Hunan Hengya Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Ningbo Wenda   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
