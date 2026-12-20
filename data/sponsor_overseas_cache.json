@@ -18317,5 +18317,35 @@
     "query_term": "Ningbo Wenda   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "长春金赛药业股份有限公司": {
+    "sponsor_en": "Changchun Jinsai Pharmaceutical Co., Ltd.",
+    "query_term": "Changchun Jinsai  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "南京瑞克卫生物医药有限公司/ 南京海融制药有限公司": {
+    "sponsor_en": "Nanjing Ruikewei Biotechnology Co., Ltd. / Nanjing Hairong Pharmaceutical Co., Ltd.",
+    "query_term": "Nanjing Ruikewei  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "广东菲鹏制药股份有限公司": {
+    "sponsor_en": "Guangdong Feipeng Pharmaceutical Co., Ltd.",
+    "query_term": "Guangdong Feipeng  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "深圳海王医药科技研究院有限公司/ 沈阳药大雷允上药业有限责任公司": {
+    "sponsor_en": "ShenZhenHaiWang Pharmaceutical Technology Research Institute Co., Ltd. / Shenyang Pharmaceutical University Lei Yunshang Pharmaceutical Co., Ltd.",
+    "query_term": "ShenZhenHaiWang   Research Institute .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "加立（深圳）生物科技有限公司/ 深圳信立泰药业股份有限公司": {
+    "sponsor_en": "Jiali (Shenzhen) Biotechnology Co., Ltd. / Shenzhen Xinlitai Pharmaceutical Co., Ltd.",
+    "query_term": "Jiali (Shenzhen)  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
