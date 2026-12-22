@@ -18377,5 +18377,41 @@
     "query_term": "Shandong Fantasi Biopharmaceuticals .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "北京博源润步医药研发有限公司": {
+    "sponsor_en": "Beijing BoYuanRunBu Pharmaceuticals YanFa Co., Ltd.",
+    "query_term": "Beijing BoYuanRunBu  YanFa .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "江苏思邈医药科技有限公司": {
+    "sponsor_en": "JiangSuSiMiao Pharmaceutical Technology Co., Ltd.",
+    "query_term": "JiangSuSiMiao   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海天蟾生物科技有限公司": {
+    "sponsor_en": "Shanghai TianChan Biotechnology Co., Ltd.",
+    "query_term": "Shanghai TianChan  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "成都景泽生物制药有限公司": {
+    "sponsor_en": "Chengdu Jingze Biopharmaceutical Co., Ltd.",
+    "query_term": "Chengdu Jingze  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "苏州泽璟生物制药股份有限公司/ 泽璟制药（浙江）有限公司": {
+    "sponsor_en": "Suzhou Zelgen Biopharmaceuticals Co., Ltd. / ZeJing Pharma (ZheJiang) Co., Ltd.",
+    "query_term": "Suzhou Zelgen Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "远大医药（中国）有限公司/ 武汉武药科技有限公司/ 上海旭东海普药业有限公司": {
+    "sponsor_en": "Grand Pharmaceutical (China) Co., Ltd. / Wuhan WuYao Technology Co., Ltd. / Shanghai XuDongHaiPu Pharmaceutical Co., Ltd.",
+    "query_term": "Grand  (China) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
