@@ -4,7 +4,7 @@
 > - **US Site Signal (`us_site`):** Confirmed clinical trial with sites in the United States registered on ClinicalTrials.gov (API v2).
 > - **Dual Filing Signal (`dual_filing`):** CDE Class 1 innovative candidate in Phase II/III with international trial registration identifier.
 > - **Manual BD Columns:** FDA IND/Orphan Drug designations and recent licensing/financing news are reserved as manual diligence fields.
-> - **Generated Date:** 2026-12-22 | **Identified High-Priority Sponsors:** 307
+> - **Generated Date:** 2026-12-23 | **Identified High-Priority Sponsors:** 308
 
 | # | Sponsor (English) | Sponsor (Chinese) | Overseas Signal(s) | China CDE Trial(s) | US Trial NCT(s) | FDA IND / Orphan Status | Licensing / Financing News | Priority |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -315,6 +315,7 @@
 | 305 | Provention Bio, Inc / Hangzhou Sino-American Huadong Pharmaceutical Co., Ltd. / Ajinomoto Bio-Pharma Services, Inc. / Almac Clinical Services LLC | Provention Bio, Inc/ 杭州中美华东制药有限公司/ Ajinomoto Bio-Pharma Services, Inc./ Almac Clinical Services LLC | US Trial Site | CTR20232381 | NCT03955666, NCT03875729 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 306 | BeiGene ( Shanghai ) Biotechnology Co., Ltd. | 百济神州（上海）生物科技有限公司 | US Trial Site | CTR20232123 | NCT05168930, NCT05604560 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 | 307 | Chengdu Enmu Biotechnology Co., Ltd. / Hisun Biopharmaceutical Co., Ltd. / Zhejiang Borui Biopharmaceuticals Co., Ltd. | 成都恩沐生物科技有限公司/ 海正生物制药有限公司/ 浙江博锐生物制药有限公司 | US Trial Site | CTR20232077 | NCT02087917, NCT01733082 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
+| 308 | Novartis Pharma AG / Novartis (China) BioMedical Research Co., Ltd. / Corden Pharma S.p.A; Sandoz GmbH | Novartis Pharma AG/ 诺华（中国）生物医学研究有限公司/ Corden Pharma S.p.A; Sandoz GmbH | US Trial Site | CTR20231739 | NCT07403214, NCT07805408 | Pending BD Review | Pending BD Review | Tier 2 (Active) |
 
 ### Strategic BD Guidance:
 1. **Cross-Border Licensing:** Sponsors with active US clinical trials have existing regulatory momentum and overseas clinical operations.

@@ -18413,5 +18413,47 @@
     "query_term": "Grand  (China) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "深圳市康哲维盛医药发展有限责任公司": {
+    "sponsor_en": "Shenzhen Covance Pharmaceutical Development Co., Ltd.",
+    "query_term": "Shenzhen Covance  Development .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "吉林天三奇药业有限公司": {
+    "sponsor_en": "Jilin Tiansanqi Pharmaceutical Co., Ltd.",
+    "query_term": "Jilin Tiansanqi  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "山东新创生物科技有限公司": {
+    "sponsor_en": "Shandong Xinchuang Biotechnology Co., Ltd.",
+    "query_term": "Shandong Xinchuang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Novartis Pharma AG/ 诺华（中国）生物医学研究有限公司/ Corden Pharma S.p.A; Sandoz GmbH": {
+    "sponsor_en": "Novartis Pharma AG / Novartis (China) BioMedical Research Co., Ltd. / Corden Pharma S.p.A; Sandoz GmbH",
+    "query_term": "Novartis",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT07403214",
+      "NCT07805408",
+      "NCT02143635",
+      "NCT07354074",
+      "NCT06619704"
+    ]
+  },
+  "苏州铂维生物科技有限公司/ 上海览屹医药科技有限公司": {
+    "sponsor_en": "Suzhou Bioview Biotechnology Co., Ltd. / Shanghai Lanyi Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Suzhou Bioview  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "EirGen Pharma Limited/ 年衍药业（上海）有限公司/ Catalent Pharma Solutions, LLC": {
+    "sponsor_en": "EirGen Pharma Limited / Nianyan Pharmaceutical (Shanghai) Co., Ltd. / Catalent Pharma Solutions, LLC",
+    "query_term": "EirGen Pharma",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
