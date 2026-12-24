@@ -18455,5 +18455,23 @@
     "query_term": "EirGen Pharma",
     "has_us_site": false,
     "us_trials": []
+  },
+  "武汉熙瑞医药科技有限公司": {
+    "sponsor_en": "Wuhan Xirui Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Wuhan Xirui   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Actelion Pharmaceuticals Ltd/ Excella GmbH & Co KG/ Excella GmbH & Co KG; Janssen Research & Development, A Division of Janssen Pharmaceutica NV; Catalent CTS, LLC; Catalent Pharma Solutions LLC.; Fisher Clinical Services; Fisher Clinical Services GmbH/ 强生（中国）投资有限公司": {
+    "sponsor_en": "Actelion Pharmaceuticals Ltd / Excella GmbH & Co KG / Excella GmbH & Co KG; Janssen Research & Development, A Division of Janssen Pharmaceutica NV; Catalent CTS, LLC; Catalent Pharma Solutions LLC.; Fisher Clinical Services; Fisher Clinical Services GmbH / Johnson & Johnson (China) Investment Co., Ltd.",
+    "query_term": "Actelion  Ltd",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海绿谷制药有限公司/ 中国海洋大学/ 中国科学院上海药物研究所": {
+    "sponsor_en": "Shanghai Green Valley Pharmaceutical Co., Ltd. / Ocean University of China / Shanghai Institute of Materia Medica, Chinese Academy of Sciences",
+    "query_term": "Shanghai Green Valley  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
