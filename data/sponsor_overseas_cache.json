@@ -18473,5 +18473,29 @@
     "query_term": "Shanghai Green Valley  .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "因弗拉克斯有限责任公司/ 上海科志康医药科技有限公司/ CATALENT PHARMA SOLUTIONS, LLC/ Catalent Germany Schorndorf GmbH": {
+    "sponsor_en": "INVERAX LIMITED. / Shanghai Kezhikang Pharmaceutical Technology Co., Ltd. / CATALENT PHARMA SOLUTIONS, LLC / Catalent Germany Schorndorf GmbH",
+    "query_term": "INVERAX .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京生物制品研究所有限责任公司": {
+    "sponsor_en": "Beijing Institute of Biological Products Co., Ltd.",
+    "query_term": "Beijing Institute of Biological Products .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "天津中医药大学": {
+    "sponsor_en": "Tianjin Zhong Pharmaceuticals University",
+    "query_term": "Tianjin Zhong  University",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "东丽株式会社/ 沈阳三生制药有限责任公司/ 武州制药株式会社川越工厂": {
+    "sponsor_en": "Toray Co., Ltd. / Shenyang Sansheng Pharmaceutical Co., Ltd. / Wushu Pharmaceutical Co., Ltd. Kawagoe Factory",
+    "query_term": "Toray .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
