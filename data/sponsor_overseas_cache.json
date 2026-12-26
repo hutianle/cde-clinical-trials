@@ -18497,5 +18497,35 @@
     "query_term": "Toray .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "南京奥利墨斯医药科技有限公司": {
+    "sponsor_en": "Nanjing Olymplus Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Nanjing Olymplus   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "瑞创生物技术有限公司": {
+    "sponsor_en": "Ruichuang Biotechnology Co., Ltd.",
+    "query_term": "Ruichuang  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "AstraZeneca UK Limited/ 阿斯利康投资（中国）有限公司/ Catalent Indiana, LLC/ AstraZeneca AB": {
+    "sponsor_en": "AstraZeneca UK Limited / AstraZeneca Investment (China) Co., Ltd. / Catalent Indiana, LLC / AstraZeneca AB",
+    "query_term": "AstraZeneca UK",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海安睿特生物医药科技有限公司/ 通化安睿特生物制药股份有限公司": {
+    "sponsor_en": "Shanghai Anrite Biopharmaceutical Technology Co., Ltd. / Tonghua Anrit Biopharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Anrite   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "润尔眼科药物（广州）有限公司": {
+    "sponsor_en": "Runer Ophthalmology Drugs (Guangzhou) Co., Ltd.",
+    "query_term": "Runer Ophthalmology Drugs (Guangzhou) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
