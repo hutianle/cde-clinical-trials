@@ -18557,5 +18557,29 @@
     "query_term": "Beijing Union  Factory",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Sanofi-Aventis Recherche & Développement/ 赛诺菲（中国）投资有限公司/ Piramal Pharma Limited/ Sanofi-Aventis Recherche & Développement; Creapharm Clinical Supplies; Fisher Clinical Services Inc.": {
+    "sponsor_en": "Sanofi-Aventis Recherche & Développement / Sanofi (China) Investment Co., Ltd. / Piramal Pharma Limited / Sanofi-Aventis Recherche & Développement; Creapharm Clinical Supplies; Fisher Clinical Services Inc.",
+    "query_term": "Sanofi-Aventis Recherche & Développement",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "厦门大学/ 厦门养生堂生物技术有限公司": {
+    "sponsor_en": "Xiamen University / Xiamen Yangsheng Hall Biotechnology Co., Ltd.",
+    "query_term": "Xiamen University",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海亿腾景昂生物医药科技有限公司": {
+    "sponsor_en": "Shanghai Yiteng Jing'ang Biomedical Technology Co., Ltd.",
+    "query_term": "Shanghai Yiteng Jing'ang   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "同宜医药（合肥）有限公司": {
+    "sponsor_en": "Tongyi Pharmaceutical (Hefei) Co., Ltd.",
+    "query_term": "Tongyi  (Hefei) .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
