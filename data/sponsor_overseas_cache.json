@@ -18581,5 +18581,29 @@
     "query_term": "Tongyi  (Hefei) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "威尚（杭州）生物医药有限公司": {
+    "sponsor_en": "WeiShang ( Hangzhou ) Biomedicine Co., Ltd.",
+    "query_term": "WeiShang ( Hangzhou ) Biomedicine .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Pfizer Inc./ 辉瑞投资有限公司/ Pfizer Manufacturing Deutschland GmbH": {
+    "sponsor_en": "Pfizer Inc. / Pfizer Inc. / Pfizer Manufacturing Deutschland GmbH",
+    "query_term": "Pfizer Inc.",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "年衍药业（珠海）有限公司": {
+    "sponsor_en": "NianYan Pharmaceutical (ZhuHai) Co., Ltd.",
+    "query_term": "NianYan  (ZhuHai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "中国中医科学院中医临床基础医学研究所": {
+    "sponsor_en": "China ZhongYiKeXueYuanZhongYiLinChuangJiChuYiXue Research Institute",
+    "query_term": "China ZhongYiKeXueYuanZhongYiLinChuangJiChuYiXue Research Institute",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
