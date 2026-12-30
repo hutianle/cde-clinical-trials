@@ -18605,5 +18605,61 @@
     "query_term": "China ZhongYiKeXueYuanZhongYiLinChuangJiChuYiXue Research Institute",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Merck Sharp & Dohme LLC/ 默沙东研发（中国）有限公司/ MSD International GmbH T/A MSD Ireland (Ballydine)": {
+    "sponsor_en": "Merck Sharp & Dohme LLC / Merck Research Laboratories (China) Co., Ltd. / MSD International GmbH T / A MSD Ireland (Ballydine)",
+    "query_term": "Merck Sharp & Dohme LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06465186",
+      "NCT02980341",
+      "NCT07535359",
+      "NCT02133742"
+    ]
+  },
+  "Visirna Therapeutics HK Limited/ 维亚臻生物技术（上海）有限公司/ Curia Bio California, Inc. (formerly known as Integrity Bio, Inc.)": {
+    "sponsor_en": "Visirna Therapeutics HK Limited / Viatris Biotechnology (Shanghai) Co., Ltd. / Curia Bio California, Inc. (formerly known as Integrity Bio, Inc.)",
+    "query_term": "Visirna Therapeutics HK",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Dr. Falk Pharma GmbH/ Vifor SA, Zweigniederlassung Medichemie Ettingen/ 深圳市康哲生物科技有限公司": {
+    "sponsor_en": "Dr. Falk Pharma GmbH / Vifor SA, Zweigniederlassung Medichemie Ettingen / Shenzhen Kangzhe Biotechnology Co., Ltd.",
+    "query_term": "Dr. Falk Pharma GmbH",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT06596252",
+      "NCT05621811",
+      "NCT03844932",
+      "NCT01038739"
+    ]
+  },
+  "Janssen Research & Development， LLC/ 强生（中国）投资有限公司/ Patheon Manufacturing Services LLC/ Janssen Research & Development, A division of Janssen Pharmaceutica NV；Fisher Clinical Services, Inc.； Fisher Clinical Services GmbH； Fisher Clinical Services UK Limited； Fisher Bioservices； Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;/ Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.； Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;/ Janssen Research & Development, A division of Janssen Pharmaceutica NV； Fisher Clinical Services, Inc.； Fisher Clinical Services GmbH； Fisher Clinical Services UK Limited； Fisher Bioservices； Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;": {
+    "sponsor_en": "Janssen Research & Development, LLC / Johnson & Johnson (China) Investment Co., Ltd. / Patheon Manufacturing Services LLC / Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC; / Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC; / Janssen Research & Development, A division of Janssen Pharmaceutica NV; Fisher Clinical Services, Inc.; Fisher Clinical Services GmbH; Fisher Clinical Services UK Limited; Fisher Bioservices; Fisher Clinical Services; Clinigen Clinical Supplies Management SA; Catalent Germany Schorndorf GmbH; Catalent CTS, LLC; Catalent Pharma Solutions, LLC;",
+    "query_term": "Janssen Research & Development, LLC",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02493868",
+      "NCT03126097",
+      "NCT04844424",
+      "NCT03239561"
+    ]
+  },
+  "Seagen Inc./ 再鼎医药（上海）有限公司/ Baxter Oncology GmbH": {
+    "sponsor_en": "Seagen Inc. / Zai Lab (Shanghai) Co., Ltd. / Baxter Oncology GmbH",
+    "query_term": "Seagen Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT02954796",
+      "NCT04795869",
+      "NCT03722823",
+      "NCT04136808"
+    ]
+  },
+  "合肥医工医药有限公司/ 广州博腾生物医药科技有限公司": {
+    "sponsor_en": "Hefei Yigong Pharmaceutical Co., Ltd. / Guangzhou Boteng Bio-Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Hefei Yigong  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
