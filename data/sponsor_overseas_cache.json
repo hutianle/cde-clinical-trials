@@ -18685,5 +18685,29 @@
     "query_term": "Junhe Meng Biopharmaceuticals (Hangzhou) .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "Takeda Pharmaceutical Company Limited/ Takeda Pharmaceutical Company Limited, Hikari Plant/ 天津武田药品有限公司": {
+    "sponsor_en": "Takeda Pharmaceutical Company Limited / Takeda Pharmaceutical Company Limited, Hikari Plant / Takeda Pharmaceutical (Tianjin) Co., Ltd.",
+    "query_term": "Takeda  Company",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "荣昌生物制药（烟台）有限公司": {
+    "sponsor_en": "RongChang Biopharma (YanTai) Co., Ltd.",
+    "query_term": "RongChang Biopharma (YanTai) .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海汇伦江苏药业有限公司": {
+    "sponsor_en": "Shanghai Huilun Jiangsu Pharmaceutical Co., Ltd.",
+    "query_term": "Shanghai Huilun Jiangsu  .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京爱泰浦生物医药科技有限责任公司": {
+    "sponsor_en": "Beijing Aitepu Biomedical Technology Co., Ltd.",
+    "query_term": "Beijing Aitepu   .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }

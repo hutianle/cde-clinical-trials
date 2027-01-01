@@ -1,9 +1,10 @@
 {
-  "last_updated": "2026-12-31 15:37:33 UTC",
-  "total_trials": 7803,
-  "total_new_drugs": 7803,
+  "last_updated": "2027-01-01 15:37:04 UTC",
+  "total_trials": 7823,
+  "total_new_drugs": 7823,
   "latest_disclosure_date": "2026-12-31",
   "daily_archives": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
