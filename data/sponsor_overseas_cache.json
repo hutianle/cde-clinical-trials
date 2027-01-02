@@ -18709,5 +18709,52 @@
     "query_term": "Beijing Aitepu   .",
     "has_us_site": false,
     "us_trials": []
+  },
+  "天士力制药集团股份有限公司": {
+    "sponsor_en": "Tasly Pharmaceutical Group Co., Ltd.",
+    "query_term": "Tasly   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "上海珊顿医药科技有限公司": {
+    "sponsor_en": "Shanghai Shandun Pharmaceutical Technology Co., Ltd.",
+    "query_term": "Shanghai Shandun   .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "重庆复创医药研究有限公司": {
+    "sponsor_en": "Chongqing Fuchuang Pharmaceutical Research Co., Ltd.",
+    "query_term": "Chongqing Fuchuang  Research .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "艾司林科（苏州）生物医药有限公司": {
+    "sponsor_en": "Acelin (Suzhou) Biopharmaceuticals Co., Ltd.",
+    "query_term": "Acelin (Suzhou) Biopharmaceuticals .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "北京三元基因工程有限公司/ 北京毕艾欧科技发展有限责任公司": {
+    "sponsor_en": "Beijing Sanyuan Genetic Engineering Co., Ltd. / Beijing Bio Technology Development Co., Ltd.",
+    "query_term": "Beijing Sanyuan Genetic Engineering .",
+    "has_us_site": false,
+    "us_trials": []
+  },
+  "Takeda Development Center Americas, Inc./ 武田（中国）国际贸易有限公司/ BSP Pharmaceuticals S.p.A./ Almac Clinical Services Limited": {
+    "sponsor_en": "Takeda Development Center Americas, Inc. / Takeda (China) International Trading Co., Ltd. / BSP Pharmaceuticals S.p.A. / Almac Clinical Services Limited",
+    "query_term": "Takeda Development Center Americas, Inc.",
+    "has_us_site": true,
+    "us_trials": [
+      "NCT04445129",
+      "NCT04759833",
+      "NCT03943446",
+      "NCT02856113"
+    ]
+  },
+  "上药东英（江苏）药业有限公司/ 成都市海通药业有限公司": {
+    "sponsor_en": "Shangyao Dongying (Jiangsu) Pharmaceutical Co., Ltd. / Chengdu Haitong Pharmaceutical Co., Ltd.",
+    "query_term": "Shangyao Dongying (Jiangsu)  .",
+    "has_us_site": false,
+    "us_trials": []
   }
 }
